@@ -384,7 +384,7 @@ func (sc *ServerController) Status() map[string]any {
 func main() {
 	pin := os.Getenv("TEACHER_PIN")
 	if pin == "" {
-		pin = "2026"
+		pin = "imi123"
 	}
 	ctrl, err := newServerController(pin)
 	if err != nil {

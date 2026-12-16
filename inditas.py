@@ -69,7 +69,7 @@ def _save_tunnel_url(url: str, port: int, stop_event: threading.Event) -> None:
         print("  ⚠️ PUBLIKUS LINK LÉTREHOZVA (várj 5-10 mp-et, ha a DNS még frissül):")
     print(f"  Diákoknak:    {url}/")
     print(f"  Kivetítőre:   http://localhost:{port}/kivetito  (vagy {url}/kivetito)")
-    print(f"  Tanári oldal: http://localhost:{port}/tanar     (vagy {url}/tanar | PIN: 2026)")
+    print(f"  Tanári oldal: http://localhost:{port}/tanar     (vagy {url}/tanar | Jelszó: imi123)")
     print("  Leállítás:    Ctrl+C vagy leallitas.command")
     print("*" * 66 + "\n", flush=True)
 

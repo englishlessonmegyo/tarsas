@@ -293,7 +293,7 @@ class TestHTTPServer(unittest.TestCase):
         self.assertEqual(ctx.exception.code, 401)
 
         # Teacher login & state
-        _, raw_tok = self._req("/api/teacher/login", "POST", {"pin": "2026"})
+        _, raw_tok = self._req("/api/teacher/login", "POST", {"pin": "imi123"})
         token = json.loads(raw_tok)["token"]
         status, raw_ts = self._req("/api/teacher/state", headers={"X-Teacher-Token": token})
         self.assertEqual(status, 200)

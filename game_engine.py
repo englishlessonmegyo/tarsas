@@ -36,7 +36,7 @@ class GameEngine:
         self,
         questions_path: str = QUESTIONS_FILE,
         state_path: str = STATE_FILE,
-        teacher_pin: str = "2026",
+        teacher_pin: str = "imi123",
         persist: bool = True,
     ):
         self.lock = threading.RLock()

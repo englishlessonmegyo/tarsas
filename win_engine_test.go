@@ -9,7 +9,7 @@ import (
 )
 
 func TestGoEngineAndHTTP(t *testing.T) {
-	eng, err := newGoGameEngine("2026")
+	eng, err := newGoGameEngine("imi123")
 	if err != nil {
 		t.Fatalf("newGoGameEngine: %v", err)
 	}
@@ -95,7 +95,7 @@ func TestGoEngineAndHTTP(t *testing.T) {
 	}
 
 	// Teacher auth check
-	loginBody, _ := json.Marshal(map[string]string{"pin": "2026"})
+	loginBody, _ := json.Marshal(map[string]string{"pin": "imi123"})
 	req := httptest.NewRequest(http.MethodPost, "/api/teacher/login", bytes.NewReader(loginBody))
 	rec := httptest.NewRecorder()
 	handler.ServeHTTP(rec, req)

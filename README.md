@@ -8,7 +8,7 @@ Online, valós idejű Kígyós-Létrás angol-karácsonyi társasjáték 13 éve
 2. A Render a repóban lévő `render.yaml` alapján automatikusan elindítja a szervert, és kapsz egy állandó `https://...onrender.com` webcímet:
    - **Diákoknak (telefonra):** `https://<sajat-render-cim>/` (szobakód: `XMAS`)
    - **Kivetítőre / táblára:** `https://<sajat-render-cim>/kivetito`
-   - **Tanári oldal:** `https://<sajat-render-cim>/tanar` (alapértelmezett PIN: `2026`)
+   - **Tanári oldal:** `https://<sajat-render-cim>/tanar` (a beállított tanári jelszóval)
 
 ## 🎅 Windows alkalmazás (`.exe`)
 Töltsd le közvetlenül a Mikulás ikonos, önálló Windows alkalmazást (Python nem szükséges hozzá):
