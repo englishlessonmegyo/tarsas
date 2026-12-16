@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎄 Karácsonyi Kígyós-Létrás — Webes Központ</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #4c1b6c 0%, #2b0c3e 60%, #1a0626 100%);
+      color: #fff9f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .frame {
+      max-width: 720px;
+      width: 100%;
+      padding: 8px;
+      border-radius: 26px;
+      background: repeating-linear-gradient(135deg, #fff 0 12px, #ff2544 12px 24px);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.5);
+    }
+    .card {
+      background: linear-gradient(180deg, #6d2e1e 0%, #4b1d12 100%);
+      border-radius: 20px;
+      padding: 26px;
+    }
+    h1 { margin: 0 0 8px 0; font-size: 1.75rem; }
+    .sub { color: #fde68a; margin: 0 0 18px 0; line-height: 1.45; }
+    .panel {
+      background: #fff9f0;
+      color: #2b1810;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: none;
+      font-weight: 800;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      color: #fff;
+    }
+    .btn-green { background: linear-gradient(180deg, #16c462, #009245); box-shadow: 0 4px 0 #005c2a; }
+    .btn-red { background: linear-gradient(180deg, #ff3e5c, #d41432); box-shadow: 0 4px 0 #8a091e; }
+    .btn-blue { background: linear-gradient(180deg, #29b6f6, #0277bd); box-shadow: 0 4px 0 #014675; }
+    .btn-gold { background: linear-gradient(180deg, #ffb830, #e07600); box-shadow: 0 4px 0 #9a4900; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; }
+    input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 2px solid #d5e3d8;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <div class="card">
+      <h1>🎄 Karácsonyi Kígyós-Létrás</h1>
+      <p class="sub">
+        3 fős angol-karácsonyi csapatjáték 13 éveseknek — 160 B1-es kérdéssel, karácsonyi hangeffektekkel, kivetítő nézettel és tanári fókuszfigyelővel.
+      </p>
+
+      <div class="panel">
+        <h3 style="margin-top:0;">1. Állandó weboldal indítása (Ingyenes, 2 kattintás)</h3>
+        <p style="margin:6px 0 12px 0; font-size:0.92rem; line-height:1.45;">
+          Mivel a játék többjátékos szervert futtat (a GitHub Pages pedig csak statikus fájlokat szolgál ki), kattints az alábbi gombra a Render.com ingyenes szerver létrehozásához ebből a repóból:
+        </p>
+        <div class="row">
+          <a class="btn btn-green" href="https://render.com/deploy?repo=https://github.com/englishlessonmegyo/tarsas" target="_blank" rel="noopener">
+            🚀 Szerver telepítése Render.com-ra
+          </a>
+          <a class="btn btn-red" href="https://github.com/englishlessonmegyo/tarsas/raw/main/KaracsonyiKigyosLetras.exe">
+            🎅 Windows alkalmazás (.exe) letöltése
+          </a>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-bottom:0;">
+        <h3 style="margin-top:0;">2. Ugrás a futó játékszerverre</h3>
+        <p style="margin:6px 0 10px 0; font-size:0.9rem;">
+          Ha már elindult a Render.com (vagy helyi `trycloudflare.com`) webcímed, másold ide egyszer:
+        </p>
+        <input id="srv-url" type="url" placeholder="https://karacsonyi-kigyos-letras.onrender.com" />
+        <div class="row">
+          <button class="btn btn-green" type="button" onclick="openView('/')">📱 Diák belépés</button>
+          <button class="btn btn-gold" type="button" onclick="openView('/kivetito')">📽️ Kivetítő nézet</button>
+          <button class="btn btn-blue" type="button" onclick="openView('/tanar')">👩‍🏫 Tanári oldal</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const KEY = "xmas_tarsas_server_url";
+    const inp = document.getElementById("srv-url");
+    const qs = new URLSearchParams(location.search).get("server");
+    inp.value = qs || localStorage.getItem(KEY) || "";
+    function openView(path) {
+      let base = inp.value.trim().replace(/\/+$/, "");
+      if (!base) {
+        alert("Előbb add meg a futó Render vagy Cloudflare szervercímet!");
+        return;
+      }
+      localStorage.setItem(KEY, base);
+      window.open(base + path, "_blank");
+    }
+  </script>
+</body>
+</html>
