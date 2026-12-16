@@ -3,6 +3,7 @@
 (function () {
   const $ = (id) => document.getElementById(id);
   let lastState = null;
+  let sse = null;
   let lastVersion = 0;
   let timerInterval = null;
   let isAnimatingRoll = false;
@@ -16,75 +17,86 @@
     return String(str || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
 
-  async function refresh() {
-    try {
-      const res = await fetch("/api/state");
-      if (!res.ok) return;
-      const data = await res.json();
-      lastState = data;
-      lastVersion = data.version;
+  function applyState(data) {
+    if (!data) return;
+    if (lastState && data.version && data.version < lastVersion) return;
+    lastState = data;
+    lastVersion = data.version;
 
-      const lr = data.lastRoll;
-      const qr = data.lastQuestionResult;
-      const qm = qr && qr.move ? qr.move : null;
+    const lr = data.lastRoll;
+    const qr = data.lastQuestionResult;
+    const qm = qr && qr.move ? qr.move : null;
 
-      const isFreshRoll = lr && lr.id !== lastAnimatedRollId && (Date.now() / 1000 - (lr.ts || 0)) < 12;
-      const isFreshBonus = qm && qm.id !== lastAnimatedBonusId && (Date.now() / 1000 - (qm.ts || 0)) < 12;
+    const isFreshRoll = lr && lr.id !== lastAnimatedRollId && (Date.now() / 1000 - (lr.ts || 0)) < 12;
+    const isFreshBonus = qm && qm.id !== lastAnimatedBonusId && (Date.now() / 1000 - (qm.ts || 0)) < 12;
 
-      if (isFreshRoll && !isAnimatingRoll && !isAnimatingBonus) {
-        lastAnimatedRollId = lr.id;
-        isAnimatingRoll = true;
-        $("proj-dice").textContent = String(lr.roll);
-        if (window.SFX) window.SFX.playDice();
-        render();
+    if (isFreshRoll && !isAnimatingRoll && !isAnimatingBonus) {
+      lastAnimatedRollId = lr.id;
+      isAnimatingRoll = true;
+      $("proj-dice").textContent = String(lr.roll);
+      if (window.SFX) window.SFX.playDice();
+      render();
+      BoardRenderer.animateRoll(
+        $("projector-board"),
+        data.board,
+        () => (lastState ? lastState.teams : []),
+        null,
+        lr,
+        (stepMsg) => {
+          $("proj-roll-text").textContent = stepMsg;
+        },
+        () => {
+          isAnimatingRoll = false;
+          render();
+        }
+      );
+    } else if (isFreshBonus && !isAnimatingRoll && !isAnimatingBonus) {
+      lastAnimatedBonusId = qm.id;
+      isAnimatingBonus = true;
+      render();
+      setTimeout(() => {
         BoardRenderer.animateRoll(
           $("projector-board"),
           data.board,
           () => (lastState ? lastState.teams : []),
           null,
-          lr,
+          qm,
           (stepMsg) => {
             $("proj-roll-text").textContent = stepMsg;
           },
           () => {
-            isAnimatingRoll = false;
+            isAnimatingBonus = false;
             render();
           }
         );
-      } else if (isFreshBonus && !isAnimatingRoll && !isAnimatingBonus) {
-        lastAnimatedBonusId = qm.id;
-        isAnimatingBonus = true;
-        render();
-        setTimeout(() => {
-          BoardRenderer.animateRoll(
-            $("projector-board"),
-            data.board,
-            () => (lastState ? lastState.teams : []),
-            null,
-            qm,
-            (stepMsg) => {
-              $("proj-roll-text").textContent = stepMsg;
-            },
-            () => {
-              isAnimatingBonus = false;
-              render();
-            }
-          );
-        }, 420);
-      } else {
-        if (lr && !lastAnimatedRollId) lastAnimatedRollId = lr.id;
-        if (qm && !lastAnimatedBonusId) lastAnimatedBonusId = qm.id;
-        render();
-      }
+      }, 200);
+    } else {
+      if (lr && !lastAnimatedRollId) lastAnimatedRollId = lr.id;
+      if (qm && !lastAnimatedBonusId) lastAnimatedBonusId = qm.id;
+      render();
+    }
+  }
+
+  async function refresh() {
+    try {
+      const res = await fetch("/api/state", { cache: "no-store" });
+      if (!res.ok) return;
+      const data = await res.json();
+      applyState(data);
     } catch (_) {}
   }
 
   function connectSSE() {
-    const sse = new EventSource("/api/events");
+    if (sse) sse.close();
+    sse = new EventSource("/api/events");
     sse.onmessage = (ev) => {
       try {
         const msg = JSON.parse(ev.data);
-        if (msg.version && msg.version !== lastVersion) refresh();
+        if (msg.state) {
+          applyState(msg.state);
+        } else if (msg.version && msg.version !== lastVersion) {
+          refresh();
+        }
       } catch (_) {}
     };
   }
@@ -275,5 +287,10 @@
 
   connectSSE();
   refresh();
-  setInterval(refresh, 5000);
+  setInterval(() => {
+    if (!sse || sse.readyState !== EventSource.OPEN) {
+      refresh();
+    }
+  }, 900);
+  setInterval(refresh, 4000);
 })();

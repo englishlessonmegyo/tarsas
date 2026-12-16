@@ -122,15 +122,18 @@ func buildGameHandler(eng *GoGameEngine) http.Handler {
 			http.Error(w, "Streaming unsupported", http.StatusInternalServerError)
 			return
 		}
+		w.Header().Set("Access-Control-Allow-Origin", "*")
 		w.Header().Set("Content-Type", "text/event-stream; charset=utf-8")
 		w.Header().Set("Cache-Control", "no-cache")
 		w.Header().Set("Connection", "keep-alive")
 		w.Header().Set("X-Accel-Buffering", "no")
 
-		ch, initVer := eng.SubscribeSSE()
+		ch, _ := eng.SubscribeSSE()
 		defer eng.UnsubscribeSSE(ch)
 
-		_, _ = fmt.Fprintf(w, "data: {\"version\":%d}\n\n", initVer)
+		initState := eng.GetPublicState("")
+		initRaw, _ := json.Marshal(map[string]any{"version": initState["version"], "state": initState})
+		_, _ = fmt.Fprintf(w, "data: %s\n\n", initRaw)
 		flusher.Flush()
 
 		ticker := time.NewTicker(12 * time.Second)
@@ -140,17 +143,18 @@ func buildGameHandler(eng *GoGameEngine) http.Handler {
 			select {
 			case <-r.Context().Done():
 				return
-			case ver := <-ch:
+			case <-ch:
 			drainLoop:
 				for {
 					select {
-					case v2 := <-ch:
-						ver = v2
+					case <-ch:
 					default:
 						break drainLoop
 					}
 				}
-				if _, err := fmt.Fprintf(w, "data: {\"version\":%d}\n\n", ver); err != nil {
+				snap := eng.GetPublicState("")
+				raw, _ := json.Marshal(map[string]any{"version": snap["version"], "state": snap})
+				if _, err := fmt.Fprintf(w, "data: %s\n\n", raw); err != nil {
 					return
 				}
 				flusher.Flush()

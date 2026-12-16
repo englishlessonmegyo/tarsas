@@ -103,44 +103,84 @@
     }
   });
 
+  function applyState(data) {
+    if (!data) return;
+    if (lastState && data.version && data.version < lastVersion) return;
+    if (studentId && !data.me) {
+      studentId = null;
+      localStorage.removeItem(STORAGE_KEY);
+    }
+    lastState = data;
+    lastVersion = data.version;
+
+    const lr = data.lastRoll;
+    const isFreshRoll = lr && lr.id !== lastAnimatedRollId && (Date.now() / 1000 - (lr.ts || 0)) < 12;
+    if (isFreshRoll && studentId && data.me && !isAnimatingMove) {
+      lastAnimatedRollId = lr.id;
+      isAnimatingMove = true;
+      render();
+      BoardRenderer.animateRoll(
+        null,
+        data.board,
+        () => (lastState ? lastState.teams : []),
+        data.me.teamId,
+        lr,
+        (stepMsg) => {
+          $("roll-feedback").textContent = stepMsg;
+        },
+        () => {
+          isAnimatingMove = false;
+          render();
+        }
+      );
+    } else {
+      if (lr && !lastAnimatedRollId) lastAnimatedRollId = lr.id;
+      render();
+    }
+  }
+
   async function refreshState() {
     try {
       const qs = studentId ? `?studentId=${encodeURIComponent(studentId)}` : "";
-      const data = await api(`/api/state${qs}`);
-      if (studentId && !data.me) {
-        studentId = null;
-        localStorage.removeItem(STORAGE_KEY);
-      }
-      lastState = data;
-      lastVersion = data.version;
-
-      const lr = data.lastRoll;
-      const isFreshRoll = lr && lr.id !== lastAnimatedRollId && (Date.now() / 1000 - (lr.ts || 0)) < 12;
-      if (isFreshRoll && studentId && data.me && !isAnimatingMove) {
-        lastAnimatedRollId = lr.id;
-        isAnimatingMove = true;
-        render();
-        BoardRenderer.animateRoll(
-          null,
-          data.board,
-          () => (lastState ? lastState.teams : []),
-          data.me.teamId,
-          lr,
-          (stepMsg) => {
-            $("roll-feedback").textContent = stepMsg;
-          },
-          () => {
-            isAnimatingMove = false;
-            render();
-          }
-        );
-      } else {
-        if (lr && !lastAnimatedRollId) lastAnimatedRollId = lr.id;
-        render();
-      }
+      const data = await api(`/api/state${qs}`, { cache: "no-store" });
+      applyState(data);
     } catch (e) {
       setConn("Disconnected", "danger");
     }
+  }
+
+  function applyPublicFromSSE(pub) {
+    if (!pub) return;
+    if (!studentId || !lastState || !lastState.me) {
+      applyState(pub);
+      return;
+    }
+    let foundTeam = null;
+    let foundMember = null;
+    for (const t of pub.teams || []) {
+      const m = (t.members || []).find((x) => x.id === studentId);
+      if (m) {
+        foundTeam = t;
+        foundMember = m;
+        break;
+      }
+    }
+    if (!foundMember) {
+      refreshState();
+      return;
+    }
+    const wasLocked = Boolean(lastState.me.lockedByTeacher || lastState.me.lockedByViolation);
+    if (Boolean(foundMember.locked) !== wasLocked) {
+      refreshState();
+      return;
+    }
+    const mergedMe = {
+      ...lastState.me,
+      teamId: foundTeam.id,
+      online: foundMember.online,
+      focusStatus: foundMember.focusStatus,
+    };
+    applyState({ ...pub, me: mergedMe });
   }
 
   function connectSSE() {
@@ -150,7 +190,9 @@
     sse.onmessage = (ev) => {
       try {
         const msg = JSON.parse(ev.data);
-        if (msg.version && msg.version !== lastVersion) {
+        if (msg.state) {
+          applyPublicFromSSE(msg.state);
+        } else if (msg.version && msg.version !== lastVersion) {
           refreshState();
         }
       } catch (_) {}
@@ -547,7 +589,7 @@
         face.textContent = String(res.roll.roll);
         isRolling = false;
         await refreshState();
-      }, 600);
+      }, 300);
     } catch (err) {
       clearInterval(animTimer);
       face.classList.remove("rolling");
@@ -568,8 +610,14 @@
   }, 5000);
 
   setInterval(() => {
+    if (!sse || sse.readyState !== EventSource.OPEN) {
+      refreshState();
+    }
+  }, 900);
+
+  setInterval(() => {
     refreshState();
-  }, 6000);
+  }, 4000);
 
   connectSSE();
   refreshState();

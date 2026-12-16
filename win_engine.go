@@ -460,7 +460,9 @@ func (e *GoGameEngine) ReportFocus(studentID string, fullscreen, focused bool, r
 		return nil, "Unknown player."
 	}
 	now := nowSec()
-	wasAway := st.FocusStatus == "tab_away"
+	wasOnline := st.Online
+	oldStatus := st.FocusStatus
+	wasAway := oldStatus == "tab_away"
 	st.Online = true
 	st.LastSeen = now
 	st.Fullscreen = fullscreen
@@ -513,7 +515,9 @@ func (e *GoGameEngine) ReportFocus(studentID string, fullscreen, focused bool, r
 	}
 
 	st.FocusStatus = newStatus
-	e.bumpAndNotifyLocked()
+	if isViolation || !wasOnline || newStatus != oldStatus {
+		e.bumpAndNotifyLocked()
+	}
 	cp := *st
 	return &cp, ""
 }

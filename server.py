@@ -21,6 +21,7 @@ ENGINE = GameEngine()
 
 class AppHandler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
+    disable_nagle_algorithm = True
 
     def log_message(self, format: str, *args) -> None:
         # Keep console clean while still printing errors if needed
@@ -95,10 +96,10 @@ class AppHandler(BaseHTTPRequestHandler):
         q: queue.Queue = queue.Queue(maxsize=64)
         with ENGINE.lock:
             ENGINE.sse_listeners.append(q)
-            initial_version = ENGINE.state["version"]
+            init_state = ENGINE.get_public_state()
 
         try:
-            init_msg = f"data: {json.dumps({'version': initial_version})}\n\n".encode("utf-8")
+            init_msg = f"data: {json.dumps({'version': init_state['version'], 'state': init_state}, ensure_ascii=False)}\n\n".encode("utf-8")
             self.wfile.write(init_msg)
             self.wfile.flush()
             while True:
@@ -107,7 +108,8 @@ class AppHandler(BaseHTTPRequestHandler):
                     # Drain queued updates to send latest version
                     while not q.empty():
                         ver = q.get_nowait()
-                    payload = f"data: {json.dumps({'version': ver})}\n\n".encode("utf-8")
+                    snap = ENGINE.get_public_state()
+                    payload = f"data: {json.dumps({'version': snap['version'], 'state': snap}, ensure_ascii=False)}\n\n".encode("utf-8")
                     self.wfile.write(payload)
                     self.wfile.flush()
                 except queue.Empty:
@@ -240,6 +242,7 @@ class AppHandler(BaseHTTPRequestHandler):
 class ReusableThreadingHTTPServer(ThreadingHTTPServer):
     allow_reuse_address = True
     daemon_threads = True
+    request_queue_size = 128
 
 
 def main() -> None:

@@ -117,20 +117,21 @@ class GameEngine:
             os.makedirs(os.path.dirname(self.state_path), exist_ok=True)
             tmp_path = self.state_path + ".tmp"
             with open(tmp_path, "w", encoding="utf-8") as f:
-                json.dump(self.state, f, ensure_ascii=False, indent=2)
+                json.dump(self.state, f, ensure_ascii=False, separators=(",", ":"))
             os.replace(tmp_path, self.state_path)
         except Exception:
             pass
 
     def _bump_and_notify(self) -> None:
         self.state["version"] += 1
-        self._save_state()
+        ver = self.state["version"]
         listeners = list(self.sse_listeners)
         for q in listeners:
             try:
-                q.put_nowait(self.state["version"])
+                q.put_nowait(ver)
             except Exception:
                 pass
+        self._save_state()
 
     def _add_public_event(self, text: str, kind: str = "info") -> None:
         self.state["events"].insert(
@@ -273,7 +274,9 @@ class GameEngine:
                 return None, "Ismeretlen diák."
 
             now = _now()
-            was_away = st["focusStatus"] == "tab_away"
+            was_online = bool(st.get("online"))
+            old_status = st.get("focusStatus")
+            was_away = old_status == "tab_away"
             st["online"] = True
             st["lastSeen"] = now
             st["fullscreen"] = bool(fullscreen)
@@ -322,7 +325,8 @@ class GameEngine:
                 self._add_alert(st, reason, detail)
 
             st["focusStatus"] = new_status
-            self._bump_and_notify()
+            if is_violation or not was_online or new_status != old_status:
+                self._bump_and_notify()
             return st, None
 
     def _active_team(self) -> dict | None:
