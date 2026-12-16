@@ -140,18 +140,17 @@
 
             return `
           <tr>
-            <td><strong>${escapeHtml(s.name)}</strong></td>
-            <td>
-              <select class="move-team-sel" data-sid="${s.id}" style="padding:5px 8px; font-size:0.84rem; min-width:165px;">
+            <td data-label="Diák"><strong>${escapeHtml(s.name)}</strong></td>
+            <td data-label="Csapat">
+              <select class="move-team-sel" data-sid="${s.id}" style="padding:5px 8px; font-size:0.84rem; min-width:140px; max-width:210px;">
                 ${teamOptions}
               </select>
             </td>
-            <td>${statusBadge}</td>
-            <td>
-              <strong>${s.violations}</strong> db
-              <span style="color:var(--muted); font-size:0.8rem;">(${Math.round(s.awaySeconds || 0)} mp távol)</span>
+            <td data-label="Állapot">${statusBadge}</td>
+            <td data-label="Elhagyások">
+              <span><strong>${s.violations}</strong> db <span style="color:var(--muted); font-size:0.8rem;">(${Math.round(s.awaySeconds || 0)} mp távol)</span></span>
             </td>
-            <td style="white-space:nowrap;">
+            <td data-label="Műveletek" style="white-space:nowrap;">
               ${
                 s.lockedByViolation || s.lockedByTeacher
                   ? `<button class="btn btn-sm btn-primary act-unlock" data-sid="${s.id}">🔓 Feloldás</button>`
@@ -349,7 +348,7 @@
     try {
       await navigator.clipboard.writeText(url);
       $("btn-copy-link").textContent = "✅ Link másolva!";
-      setTimeout(() => ($("btn-copy-link").textContent = "📋 Diák link másolása"), 2000);
+      setTimeout(() => ($("btn-copy-link").textContent = "📋 Diák link"), 2000);
     } catch (_) {
       prompt("Másold ki a diákok linkjét:", url);
     }

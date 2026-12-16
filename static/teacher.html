@@ -6,13 +6,13 @@
   <title>Tanári Vezérlőpult — Karácsonyi Kígyós-Létrás</title>
   <link rel="stylesheet" href="/static/styles.css" />
 </head>
-<body>
+<body class="teacher-page">
   <header class="snow-bar">
     <h1>👩‍🏫 Tanári Vezérlőpult <span id="t-round-pill" class="pill">1. kör</span></h1>
-    <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+    <div class="teacher-header-actions">
       <span id="t-room-pill" class="pill ok">Szobakód: XMAS</span>
-      <button id="btn-copy-link" class="btn btn-sm btn-ghost" type="button">📋 Diák link másolása</button>
-      <a href="/kivetito" target="_blank" class="btn btn-sm btn-gold" style="text-decoration:none;">📽️ Kivetítő megnyitása</a>
+      <button id="btn-copy-link" class="btn btn-sm btn-ghost" type="button">📋 Diák link</button>
+      <a href="/kivetito" target="_blank" class="btn btn-sm btn-gold" style="text-decoration:none;">📽️ Kivetítő</a>
     </div>
   </header>
 
@@ -32,8 +32,8 @@
   <!-- DASHBOARD -->
   <main id="t-dashboard" class="container hidden">
     <!-- TOP CONTROLS -->
-    <div class="card" style="margin-bottom:14px; display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap;">
-      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+    <div class="card teacher-controls-card">
+      <div class="teacher-controls-btns">
         <button id="btn-start" class="btn btn-primary" type="button">▶️ Játék indítása</button>
         <button id="btn-pause" class="btn btn-ghost hidden" type="button">⏸️ Szünet</button>
         <button id="btn-resume" class="btn btn-primary hidden" type="button">▶️ Folytatás</button>
@@ -76,7 +76,7 @@
 
     <!-- TAB: STUDENTS & FOCUS -->
     <section id="tab-students" class="tab-panel">
-      <div class="game-grid" style="grid-template-columns: minmax(0, 1.4fr) minmax(300px, 0.9fr);">
+      <div class="teacher-split-main">
         <div class="card">
           <h3 style="margin-top:0;">🧑‍🎓 Csatlakozott diákok élő állapota</h3>
           <div class="table-wrap">
@@ -118,7 +118,7 @@
 
         <form id="add-q-form" class="hidden" style="background:#f8fbf9; border:1px solid var(--border); border-radius:12px; padding:14px; margin-bottom:14px;">
           <h4 style="margin-top:0;">➕ Új kérdés hozzáadása</h4>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
+          <div class="teacher-form-2col" style="margin-bottom:10px;">
             <input id="nq-cat" placeholder="Kategória (pl. Culture & Traditions)" value="Teacher Custom" />
             <select id="nq-lvl">
               <option value="A2">A2 (könnyebb)</option>
@@ -126,13 +126,13 @@
             </select>
           </div>
           <textarea id="nq-q" rows="2" placeholder="Angol kérdés (13 éveseknek, max B1 szókincs)..." style="margin-bottom:10px;" required></textarea>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+          <div class="teacher-form-2col" style="gap:8px; margin-bottom:10px;">
             <input id="nq-o0" placeholder="A opció" required />
             <input id="nq-o1" placeholder="B opció" required />
             <input id="nq-o2" placeholder="C opció" required />
             <input id="nq-o3" placeholder="D opció" required />
           </div>
-          <div style="display:grid; grid-template-columns:180px 1fr; gap:10px; margin-bottom:10px;">
+          <div class="teacher-form-corr" style="margin-bottom:10px;">
             <select id="nq-correct">
               <option value="0">Helyes: A</option>
               <option value="1">Helyes: B</option>
@@ -144,7 +144,7 @@
           <button class="btn btn-primary btn-sm" type="submit">Mentés a kérdésbankba</button>
         </form>
 
-        <div style="display:grid; grid-template-columns: minmax(180px, 2fr) 1fr 1fr 1fr; gap:10px;">
+        <div class="teacher-filter-grid">
           <input id="q-search" type="text" placeholder="Keresés a kérdésekben..." />
           <select id="q-filter-cat"><option value="">Minden kategória</option></select>
           <select id="q-filter-lvl">
@@ -166,7 +166,7 @@
 
     <!-- TAB: TEAMS & GAME -->
     <section id="tab-teams" class="tab-panel hidden">
-      <div class="game-grid" style="grid-template-columns: 1fr 1fr;">
+      <div class="teacher-split-equal">
         <div class="card">
           <h3 style="margin-top:0;">🏆 Csapatok állása</h3>
           <div id="t-teams-list"></div>
@@ -188,7 +188,7 @@
             <input id="set-strict" type="checkbox" style="width:auto;" />
             Fókusz-zár (Másik fülre / alkalmazásra váltás észlelése és azonnali képernyőzár)
           </label>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:14px;">
+          <div class="teacher-form-2col" style="margin-bottom:14px;">
             <div>
               <label style="font-weight:700; display:block; margin-bottom:4px;">Zárolás ennyi figyelmeztetés után (0 = nincs auto-zár)</label>
               <input id="set-strikes" type="number" min="0" max="20" />
