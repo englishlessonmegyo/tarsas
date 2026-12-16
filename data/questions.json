@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "q001",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In Japan, millions of families reserve KFC fried chicken buckets weeks ahead for Christmas Eve. How did this unusual custom begin in 1974?",
+    "options": [
+      "Japanese supermarkets stopped selling roast turkey and beef during the final week of the year",
+      "A clever advertising campaign convinced shoppers it was a classic Western holiday meal",
+      "A famous television drama showed its main hero celebrating Christmas Eve with crispy chicken",
+      "American soldiers stationed in Tokyo taught local families to cook Southern fried chicken in December"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: KFC's 1974 'Kentucky for Christmas!' campaign was so successful in Japan that it created a nationwide December habit."
+  },
+  {
+    "id": "q002",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In Ukraine, many families hide an artificial spider and shiny web inside their Christmas tree. What folk legend explains this custom?",
+    "options": [
+      "Spiders spun silver and gold webs on a poor family's bare tree overnight",
+      "Spiders were believed to protect wooden houses from freezing winter winds",
+      "Ancient Carpathian travelers followed spider webs to find shelter in snowstorms",
+      "Winter spiders eat pine beetles that would otherwise damage indoor fir trees"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: In the Legend of the Christmas Spider, magical webs turned into real silver and gold in the morning sunlight."
+  },
+  {
+    "id": "q003",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "December 25 falls right in the middle of hot Australian summer. How do many Australian families celebrate Christmas Day?",
+    "options": [
+      "They stay indoors all afternoon with air conditioners set to winter temperatures",
+      "They eat cold seafood and have sunny beach barbecues outdoors",
+      "They officially hold their biggest Christmas celebration during snowy July instead",
+      "They travel to mountain ski resorts in New Zealand to see real snowfall"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Prawns, fresh fruit salads, pavlova, and beach cricket are classic Australian Christmas traditions!"
+  },
+  {
+    "id": "q004",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Iceland celebrates 'Jolabokaflod' on December 24, known as the 'Christmas Book Flood'. What do people do that evening?",
+    "options": [
+      "Local authors travel from village to village reading winter poetry aloud",
+      "Town libraries lend out every hardcover novel completely free before New Year",
+      "Families exchange books and spend the night reading with hot chocolate",
+      "Children must finish reading a short story before opening any wrapped toys"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Iceland publishes more books per person than almost any other country, and most sales happen in December!"
+  },
+  {
+    "id": "q005",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Spain, children traditionally wait until January 6 for their main presents. Who brings those gifts according to Spanish tradition?",
+    "options": [
+      "Kind neighborhood bakers on the morning of Epiphany",
+      "The Three Wise Men arriving after following the star",
+      "A friendly winter spirit from the Pyrenees mountains",
+      "St. Nicholas traveling south after visiting northern Europe"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Spanish cities host huge parades on January 5 before kids wake up to gifts from Los Reyes Magos on January 6!"
+  },
+  {
+    "id": "q006",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In Caracas, Venezuela, cities close several main roads early on mornings before Christmas. How do many locals travel to church?",
+    "options": [
+      "They travel together on roller skates through the streets",
+      "They ride decorated bicycles slowly down the closed avenues",
+      "They walk in giant lantern parades carrying painted wooden stars",
+      "They take small decorated boats along the central city canal"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: During 'Las Patinatas', kids even tie string to a toe and hang it out the window so passing skaters can tug it to wake them up!"
+  },
+  {
+    "id": "q007",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Hungary, Austria, and Germany, St. Nicholas visits on the night of December 5. Why are shiny clean boots placed near the window?",
+    "options": [
+      "So St. Nicholas can fill them with sweets and small surprises",
+      "To stop muddy footprints from reaching the living room carpet",
+      "Because cold window drafts keep chocolate from melting overnight",
+      "To show parents that winter clothes were properly dried before morning"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: St. Nicholas died on December 6 around 343 AD, and the Dutch name 'Sinterklaas' later evolved into 'Santa Claus'."
+  },
+  {
+    "id": "q008",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In Norway, some families still hide every broom in the house on Christmas Eve. What old folklore explains this?",
+    "options": [
+      "Birch brooms were saved to light outdoor bonfires on New Year's Eve",
+      "Sweeping after dark was thought to brush away good luck for January",
+      "Witches and bad spirits were said to hunt for brooms to fly on",
+      "Leaving brooms near doors was considered bad luck for travelers"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Centuries ago, Norwegians locked brooms safely in closets so no mischievous witch could steal a ride!"
+  },
+  {
+    "id": "q009",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In the UK, people pull colorful paper 'Christmas crackers' across the dinner table until they pop. What three things are always inside?",
+    "options": [
+      "A recipe card, a silver ribbon, and a fruit sweet",
+      "A lottery ticket, a winter riddle, and a warm sock",
+      "A paper crown, a silly joke, and a tiny toy",
+      "A chocolate coin, a mini wax candle, and a lucky bell"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: London sweet-maker Tom Smith invented crackers in the 1840s after hearing logs crackle and pop in his fireplace!"
+  },
+  {
+    "id": "q010",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Which country holds the record for the longest Christmas season, starting carols and decorations right when September arrives?",
+    "options": [
+      "Northern Brazil near the Amazon",
+      "Ireland along the Atlantic coast",
+      "The Philippines across its islands",
+      "Eastern Canada around Quebec"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: In the Philippines, the four '-ber' months (SeptemBER to DecemBER) kick off 4 full months of music and star lanterns!"
+  },
+  {
+    "id": "q011",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In Hungary, 'szaloncukor' was originally a French soft candy. Why did Hungarians call it 'szalon' (parlor) candy?",
+    "options": [
+      "Because bakers wrapped each piece to look like tiny parlor pillows",
+      "Because fashionable hair salons in Budapest first sold it to visitors",
+      "Because candy makers had to store boxes inside cool cellar rooms",
+      "Because families hung it on trees inside their guest parlor"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Szaloncukor is uniquely Hungarian—invented in the 1800s when trees stood in the front guest room ('szalon')."
+  },
+  {
+    "id": "q012",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Mexico, neighbors celebrate 'Las Posadas' for nine evenings before Christmas, walking from house to house singing. What does 'posada' mean?",
+    "options": [
+      "A sweet honey pastry",
+      "An inn or place to stay",
+      "A bright northern star",
+      "A colorful paper lantern"
+    ],
+    "correctIndex": 1,
+    "explanation": "Las Posadas reenacts Mary and Joseph seeking shelter—ending with neighbors opening the door for food, songs, and a piñata!"
+  },
+  {
+    "id": "q013",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Italy, La Befana brings sweets to children on January 5—or black 'coal' to naughty kids. What is Italian Christmas coal made of?",
+    "options": [
+      "Roasted black chestnuts from mountain forests",
+      "Dark rye bread toasted with black pepper",
+      "Sweet black sugar rock candy",
+      "Bitter cocoa beans coated in dark syrup"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Even kids who receive 'carbone' in Italy actually get crunchy sweet sugar candy!"
+  },
+  {
+    "id": "q014",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Every December since 1966, the Swedish town of Gavle builds a giant 13-meter straw goat. Why does it regularly appear in world news?",
+    "options": [
+      "Pranksters repeatedly try to set the goat on fire",
+      "Tourists travel there to set a world record for tallest sculpture",
+      "Volunteers hide thousands of chocolate coins deep inside the straw",
+      "Local farmers race vintage tractors around the square on Christmas Eve"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Despite guards, fences, and cameras, the Gavle Goat has been burned down nearly 40 times since 1966!"
+  },
+  {
+    "id": "q015",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In Norway and Sweden, families leave a bowl of warm rice porridge with butter on Christmas Eve—NOT for Santa, but for whom?",
+    "options": [
+      "Traveling postal workers delivering late holiday cards",
+      "The oldest barn owl watching over the horses",
+      "Hungry Arctic foxes living near forest farms",
+      "A tiny folklore farm gnome called the Nisse"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Folklore warns that if you forget the butter on the Nisse's porridge, the grumpy gnome plays tricks on the farm all year!"
+  },
+  {
+    "id": "q016",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Poland, families traditionally set one extra empty plate at the Christmas Eve dinner table. Why do they keep this seat ready?",
+    "options": [
+      "In case a serving dish cracks during the hot soup course",
+      "To honor missing loved ones and welcome any unexpected guest",
+      "Because Polish etiquette requires an even number of plates",
+      "To hold the braided bread loaf before dinner starts"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Polish tradition, nobody should ever be turned away cold or hungry on Christmas Eve."
+  },
+  {
+    "id": "q017",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "German Christmas markets started in the late Middle Ages around the 1300s. What was their main original purpose?",
+    "options": [
+      "To collect annual castle taxes from visiting merchants",
+      "To help townspeople buy winter food and warm supplies",
+      "To sell imported tropical fruit to wealthy nobles only",
+      "To let traveling actors perform plays when outdoor theaters froze"
+    ],
+    "correctIndex": 1,
+    "explanation": "Medieval December markets gave locals a chance to stock up on meat, wool, and candles before the harshest winter weeks."
+  },
+  {
+    "id": "q018",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Greece, alongside pine trees, many families decorate small wooden boats with sparkling lights. Why are boats a Greek holiday symbol?",
+    "options": [
+      "Mediterranean law strictly protects pine forests from being cut",
+      "Ancient myths said winter sunlight arrived across the Aegean Sea",
+      "They honor Greek sailors and St. Nicholas returning safely",
+      "Families float lit toy boats into harbors on December 26"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: St. Nicholas is the patron saint of sailors, so lit boats celebrated fathers and brothers coming home safely from sea!"
+  },
+  {
+    "id": "q019",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In the Czech Republic, people float tiny walnut shells holding lit candles in water on Christmas Eve. What does sailing into the center predict?",
+    "options": [
+      "You will stay peacefully at home all year",
+      "You will win a prize at the village market",
+      "Spring weather will arrive much earlier than normal",
+      "You will go on a journey or big adventure"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Staying near the bowl's edge means staying home; drifting across open water predicts travel in the new year!"
+  },
+  {
+    "id": "q020",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: December 26 is called 'Boxing Day' in Britain, Canada, and Australia. Where did that unusual name actually come from?",
+    "options": [
+      "Boxes of money and gifts given to workers",
+      "Traditional neighborhood boxing matches held in town squares",
+      "Sailors loading wooden cargo crates before winter storms",
+      "Packing glass ornaments back into wooden boxes early"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Victorian servants worked on Christmas Day, so on Dec 26 they got the day off plus a 'Christmas box' of coins and food!"
+  },
+  {
+    "id": "q021",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Finland and Estonia, visiting a hot sauna on Christmas Eve afternoon is a major tradition. How do families usually act inside?",
+    "options": [
+      "They compete to see who handles the highest heat",
+      "They hide small candy packets under the wooden benches",
+      "They stay calm and quiet before the holiday meal",
+      "They sing cheerful carols loudly to wake the neighborhood"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: The Finnish Christmas sauna is treated as a peaceful ritual to wash away stress before evening celebrations begin."
+  },
+  {
+    "id": "q022",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why do Central European countries celebrate St. Nicholas on December 6 AND Baby Jesus or Angels on December 24?",
+    "options": [
+      "Early printing calendars accidentally printed two holiday dates",
+      "An 18th-century royal treaty created two separate winter holidays",
+      "Medieval mail ships took eighteen days to cross northern Europe",
+      "A 1500s religious reform shifted gift-giving to December 24"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: In the 1500s, Martin Luther promoted the Christ Child ('Christkind') on Dec 24 alongside older Dec 6 St. Nicholas customs!"
+  },
+  {
+    "id": "q023",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Iceland has 13 mischievous 'Yule Lads' who visit one each night before Christmas! Which pair are REAL traditional Yule Lad names?",
+    "options": [
+      "Door-Slammer and Spoon-Licker",
+      "Clock-Stopper and Boot-Chewer",
+      "Chimney-Sleeper and Cookie-Crusher",
+      "Snowball-Thrower and Hat-Hider"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Door-Slammer, Spoon-Licker, Sausage-Swiper, and Window-Peeper are all real Icelandic Yule Lads!"
+  },
+  {
+    "id": "q024",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "In 1932, King George V began the British monarch's live Christmas radio speech. Which famous author helped write that historic first broadcast?",
+    "options": [
+      "Charles Dickens in his later years",
+      "Agatha Christie on a winter train",
+      "J.R.R. Tolkien from Oxford University",
+      "Rudyard Kipling, author of The Jungle Book"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Radio was brand new in homes, and millions across the world tuned in simultaneously to hear the King's live voice!"
+  },
+  {
+    "id": "q025",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: How does Canada Post handle children's letters mailed to 'Santa Claus, North Pole, H0H 0H0' each year?",
+    "options": [
+      "Only letters mailed before November 15 receive responses",
+      "A central computer prints identical standard postcards automatically",
+      "Letters are archived unread inside a post office museum",
+      "Thousands of postal volunteers write personal replies back"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Over 6,000 volunteers answer letters in more than 30 languages—including Braille—using the real code H0H 0H0!"
+  },
+  {
+    "id": "q026",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "The word 'Advent' (the four weeks before Christmas) comes from the Latin 'adventus'. What does 'adventus' mean?",
+    "options": [
+      "Coming or arrival",
+      "Cold December night",
+      "Joyful winter feast",
+      "Lighted pine branch"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Paper Advent calendars began in Germany around 1900—chocolate behind the tiny doors arrived in the 1950s!"
+  },
+  {
+    "id": "q027",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Ethiopia, Christmas ('Genna') is celebrated on January 7 instead of December 25. Why is the date different?",
+    "options": [
+      "Ancient rulers moved it to avoid winter tax collectors",
+      "Heavy December rains block roads across mountain towns",
+      "Ethiopia uses an older 13-month calendar",
+      "January is the coldest snow month in East Africa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: The Ethiopian calendar has 12 months of 30 days plus a short 5- or 6-day 13th month, sitting ~7 years behind ours!"
+  },
+  {
+    "id": "q028",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Many Americans think hiding a glass pickle ornament on the tree is an old German custom—yet most Germans don't know it! Why?",
+    "options": [
+      "World War I soldiers lost the original recipe in Berlin",
+      "It started as a joke in a 1950s Hollywood film",
+      "A US store likely invented the story to sell glass pickles",
+      "German towns banned green vegetable ornaments in 1920"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: In the 1880s, Woolworth's imported German glass fruit and vegetable ornaments, and clever sales stories boosted pickle sales!"
+  },
+  {
+    "id": "q029",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "On December 7 in Colombia, families light millions of colorful paper lanterns outside homes for 'Día de las Velitas'. What does this night celebrate?",
+    "options": [
+      "Testing city power grids before New Year's Eve",
+      "Guiding migrating birds south toward the Andes",
+      "Neighborhood wishes for peace, hope, and togetherness",
+      "Marking the longest sunny afternoon of summer"
+    ],
+    "correctIndex": 2,
+    "explanation": "Entire streets glow with candle-lit paper lanterns while neighbors gather to share music and sweet fritters."
+  },
+  {
+    "id": "q030",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In Hungarian tradition, poppy-seed roll ('mákos bejgli') and New Year lentils symbolize good luck. Why were tiny seeds linked to fortune?",
+    "options": [
+      "Hundreds of tiny seeds represented wealth and plenty",
+      "Ancient bakers believed tiny seeds kept dough fresh longer",
+      "Astronomers compared poppy seeds to winter stars",
+      "Poppy seeds cost more than silver coins in medieval towns"
+    ],
+    "correctIndex": 0,
+    "explanation": "Across Central Europe, foods packed with hundreds of small grains symbolized coins multiplying and full pantries!"
+  },
+  {
+    "id": "q031",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Turku, Finland, officials proclaim a 700-year-old 'Christmas Peace' on December 24 at noon. In medieval times, what happened if someone broke it?",
+    "options": [
+      "Their family had to host traveling choir singers",
+      "They had to sweep snow off the town square",
+      "They lost their right to buy spices at winter markets",
+      "Legal punishments for crimes were doubled during the holidays"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Breaking 'Joulurauha' historically doubled the normal penalty—encouraging everyone to keep peace and respect!"
+  },
+  {
+    "id": "q032",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In the Netherlands, Sinterklaas gifts are often hidden inside funny handmade papier-mâché sculptures called 'Surprises'. What always comes attached to them?",
+    "options": [
+      "A map showing where the wrapping paper came from",
+      "A personal rhyming poem teasing the receiver gently",
+      "A wooden puzzle lock requiring three clues",
+      "A baked spiced biscuit shaped like a windmill"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: The funny personalized poem—often poking gentle fun at the person's habits—matters more than the gift's price!"
+  },
+  {
+    "id": "q033",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "During World War I in December 1914, enemy soldiers climbed out of muddy trenches for the 'Christmas Truce'. What sport did they famously play together?",
+    "options": [
+      "Relay races between barbed wires",
+      "Football in No Man's Land",
+      "Snowball target games at dusk",
+      "Ice hockey on a frozen pond"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Soldiers sang carols, traded chocolate and uniform buttons, and kicked improvised footballs before generals forbade truces in 1915."
+  },
+  {
+    "id": "q034",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Many people think Coca-Cola invented Santa's red suit in 1931. When did artists actually first draw Santa wearing red?",
+    "options": [
+      "Decades earlier in the 1860s–1880s illustrations",
+      "In a 1929 Japanese winter magazine",
+      "Only after color television arrived in 1955",
+      "Right after World War I ended in 1919"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Cartoonist Thomas Nast drew red-suited Santa in the 1860s—Coca-Cola artist Haddon Sundblom just made that friendly red look iconic!"
+  },
+  {
+    "id": "q035",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Look at real snowflakes under a microscope: why do crystal snowflakes almost always have 6 symmetrical arms?",
+    "options": [
+      "Water molecules naturally bond in six-sided rings",
+      "Cloud dust grains always have six flat edges",
+      "Earth's gravity pulls ice equally in six ways",
+      "High winds spin freezing clouds at 60 degrees"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: In 1885, farmer Wilson Bentley took over 5,000 microscope photos of snowflakes and never found two identical ones!"
+  },
+  {
+    "id": "q036",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Reindeer are the only mammals whose eyes change color seasonally—from gold in summer to deep blue in winter! How does blue help them?",
+    "options": [
+      "It protects their eyes from glaring summer sun",
+      "It helps calves spot their mothers in blizzards",
+      "It lets them detect warm blood through deep snow",
+      "It boosts light sensitivity in dark Arctic twilight"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: A reflective layer behind the reindeer's retina shifts color in winter darkness, making eyes hundreds of times more sensitive!"
+  },
+  {
+    "id": "q037",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Male reindeer drop their antlers in early winter, while female reindeer keep theirs until spring! What does that tell us about Santa's horned sleigh team?",
+    "options": [
+      "They are all young reindeer calves under one year",
+      "Reindeer regrow antlers overnight in late December",
+      "North Pole cold freezes male antlers permanently on",
+      "In December artwork, the antlered reindeer are female"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Pregnant female reindeer keep antlers all winter to clear snow and protect feeding spots—girl power on Santa's sleigh!"
+  },
+  {
+    "id": "q038",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "December 21 is the Winter Solstice, the shortest day of the year in Europe. What happens to daylight right AFTER December 21?",
+    "options": [
+      "Days immediately start getting slightly longer again",
+      "Mornings brighten while afternoons keep getting shorter",
+      "Daylight stays unchanged for four full weeks",
+      "Days keep shrinking until the end of January"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Even though January is often colder ('seasonal lag'), the Sun actually stays above the horizon longer right after Dec 21!"
+  },
+  {
+    "id": "q039",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Pure liquid water and clear ice cubes are transparent, yet fresh snow looks bright white. What causes snow's white appearance?",
+    "options": [
+      "Crystal surfaces scatter all sunlight colors equally",
+      "Cold outdoor air reflects moonlight during daytime",
+      "Tiny bubbles trap white cloud mist inside flakes",
+      "Frozen water absorbs red and green light wavelengths"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Deep compressed glacier ice looks bright BLUE because air pockets get squeezed out and ice absorbs red wavelengths!"
+  },
+  {
+    "id": "q040",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In 1965, Gemini 6 astronauts Wally Schirra and Thomas Stafford played 'Jingle Bells' from orbit! Which instruments did they sneak aboard?",
+    "options": [
+      "A plastic recorder and tuning fork",
+      "A miniature wooden flute and brass triangle",
+      "A folding pocket violin and silver whistle",
+      "A tiny harmonica and small sleigh bells"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Those tiny instruments became the first musical instruments ever played in outer space—now displayed at the Smithsonian!"
+  },
+  {
+    "id": "q041",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why does the outdoors feel strangely quiet right after a thick layer of fresh fluffy snow falls?",
+    "options": [
+      "Freezing air slows sound waves down completely",
+      "Ice crystals reflect echoes straight up into space",
+      "Air pockets inside fluffy snow absorb sound waves",
+      "Low winter clouds press noise downward into soil"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: If snow melts and refreezes into hard ice crust, sound actually bounces farther—making footsteps super loud!"
+  },
+  {
+    "id": "q042",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Why did Sir Henry Cole commission the world's very first printed Christmas card in London in 1843?",
+    "options": [
+      "He was too busy to write personal letters",
+      "To raise money for a new London railway line",
+      "He wanted to advertise his new art school",
+      "British post offices banned handwritten envelopes in December"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: He printed 1,000 cards saying 'A Merry Christmas and a Happy New Year to You' so he only had to sign and mail them!"
+  },
+  {
+    "id": "q043",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Fun Fact: In 1818, the famous carol 'Silent Night' ('Csendes éj') was first played in an Austrian village on a guitar instead of the church organ. Why?",
+    "options": [
+      "The town mayor banned loud organ music after midnight",
+      "The choir preferred modern Spanish folk instruments",
+      "The village church organ broke before Christmas Eve",
+      "Heavy snow buried the sheet music inside the tower"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Priest Joseph Mohr and teacher Franz Gruber composed the melody in one afternoon for two voices and a simple guitar!"
+  },
+  {
+    "id": "q044",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Fun Fact: 'Jingle Bells' (1857) is sung around the world every Christmas—yet what famous topic is completely missing from its lyrics?",
+    "options": [
+      "Any mention of cold snow or bells",
+      "Any rhyming lines inside the chorus",
+      "Any mention of horses pulling sleighs",
+      "Any mention of Christmas or Santa Claus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Published in 1857 as 'The One Horse Open Sleigh', it never once mentions Christmas, December, or Santa!"
+  },
+  {
+    "id": "q045",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why are evergreen trees like pine and fir able to keep green needles all winter without dropping them like oak leaves?",
+    "options": [
+      "Their roots dig deeper into warm underground springs",
+      "Pine bark generates chemical heat during freezing nights",
+      "Evergreen branches absorb extra moonlight during winter",
+      "Waxy needles contain natural antifreeze chemicals inside cells"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Narrow waxy needles lose very little water and protect cells from freezing—symbolizing life through dark winters!"
+  },
+  {
+    "id": "q046",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "In early January, Earth is actually CLOSER to the Sun than in July! What actually causes December winter in Hungary?",
+    "options": [
+      "Earth's 23.5-degree tilt angles us away from sunlight",
+      "Solar radiation weakens slightly at the end of December",
+      "Thick Arctic icebergs cool down Atlantic winds",
+      "The Moon casts faint winter shadows across Europe"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Around Jan 3, Earth is ~5 million km closer to the Sun than in July—yet tilted sunlight spreads weakly over northern winter!"
+  },
+  {
+    "id": "q047",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Every December since 1947, Oslo sends a giant 20-meter spruce tree to Trafalgar Square in London. Why does Norway send this gift?",
+    "options": [
+      "Britain pays for Norwegian forestry research each autumn",
+      "To advertise Norwegian winter ski resorts to commuters",
+      "To thank Britain for World War II support",
+      "To celebrate a 19th-century royal wedding anniversary"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Nicknamed the 'Queen of the Forest', the spruce is an annual symbol of friendship and gratitude between Norway and Britain."
+  },
+  {
+    "id": "q048",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Edward Johnson lit the very first electric Christmas tree in 1882 with 80 bulbs. Why did normal families wait ~40 years to buy electric lights?",
+    "options": [
+      "City fire departments banned colored bulbs until 1920",
+      "Most homes lacked electricity and lights cost a fortune",
+      "People preferred wax candles for twenty more years",
+      "Early glass bulbs shattered near dry pine sap"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: In the 1890s, a single string of tree lights cost about $300 in today's money—so families actually RENTED them for Christmas week!"
+  },
+  {
+    "id": "q049",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why does wearing a damp cotton shirt in freezing wind make you lose body heat dramatically faster than dry wool?",
+    "options": [
+      "Wool chemically creates heat whenever snow touches it",
+      "Water conducts heat 25 times faster than air",
+      "Damp sleeves stop blood circulation in your hands",
+      "Cotton fibers shrink tightly when cooled below zero"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wool traps insulating pockets of still dry air; wet cotton collapses and pulls warmth right out of your skin!"
+  },
+  {
+    "id": "q050",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Road salt melts ice by lowering water's freezing point. Why do cities in super-cold places like Siberia or northern Canada switch to sand below -15°C?",
+    "options": [
+      "Even salty water freezes solid at extreme temperatures",
+      "Snowplows cannot spread white salt in blizzards",
+      "Cold rock salt turns toxic to concrete bridges",
+      "Salt freezes into sharp slippery crystals below -15°C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Normal road salt stops working effectively around -10°C to -15°C, so cold regions rely on grit and gravel for traction!"
+  },
+  {
+    "id": "q051",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Where did the real historical St. Nicholas—the 4th-century bishop behind Mikulás and Santa Claus—actually live?",
+    "options": [
+      "In Myra, inside modern-day sunny Turkey",
+      "In snowy Lapland in northern Finland",
+      "In medieval Nuremberg in southern Germany",
+      "On a quiet island off northern Scotland"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: St. Nicholas lived in Myra (today Demre, Turkey) around 300 AD and became famous for secretly tossing gold coins through windows!"
+  },
+  {
+    "id": "q052",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "How does mistletoe stay bright green high up in bare oak or apple trees during winter without any roots touching soil?",
+    "options": [
+      "It taps water and minerals from its host tree",
+      "It sends invisible hair-thin roots down to the ground",
+      "It traps melting snow inside hollow white berries",
+      "It feeds on dormant beetles hiding under tree bark"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Mistletoe is a semi-parasite! Birds eat the sticky berries and wipe seeds onto high branches where new mistletoe grows."
+  },
+  {
+    "id": "q053",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Rudolph the Red-Nosed Reindeer was NOT from ancient legend. Who actually created Rudolph in 1939?",
+    "options": [
+      "An American radio host looking for new songs",
+      "A Norwegian folk writer in nineteenth-century Oslo",
+      "Walt Disney's animation team during a winter storm",
+      "A store copywriter making a free promotional booklet"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Copywriter Robert May wrote Rudolph for Montgomery Ward stores—and 2.4 million free copies flew off shelves the first Christmas!"
+  },
+  {
+    "id": "q054",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Thanks to Earth's 24 time zones, roughly how many hours of nighttime would Santa get on Christmas Eve if flying east-to-west?",
+    "options": [
+      "Nearly 48 hours because the poles stay dark",
+      "Exactly 24 hours across every continent",
+      "Exactly 12 hours from midnight to noon",
+      "About 31 hours by chasing night westward"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Crossing time zones from the International Date Line westward gives ~31 hours of night—still needing thousands of stops per second!"
+  },
+  {
+    "id": "q055",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Why did medieval European bakers save rare spices like cinnamon, cloves, and nutmeg for special winter gingerbread?",
+    "options": [
+      "Cloves grew only inside European glasshouses in winter",
+      "Bakers ran out of regular sea salt in December",
+      "Imported spices were luxury goods that preserved food",
+      "Spices made honey dough rise without yeast"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Spices shipped from Asia cost as much as weeks of wages—making spiced cookies a true once-a-year holiday treat!"
+  },
+  {
+    "id": "q056",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: How can you test in 2 seconds whether shiny Christmas wrapping paper can be recycled with paper?",
+    "options": [
+      "Tear a straight line to look for silver dust",
+      "Dip one corner inside cold water for ten seconds",
+      "Hold it near a lamp to check if light passes",
+      "Crumple it up—real paper stays scrunched in a ball"
+    ],
+    "correctIndex": 3,
+    "explanation": "Foil, glitter, and plastic wrapping paper springs back open and jams paper-recycling machines!"
+  },
+  {
+    "id": "q057",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In Japan, 'Furoshiki' uses patterned squares of cloth to tie gifts with zero tape or paper. What happens to the cloth afterward?",
+    "options": [
+      "It becomes a reusable bag, scarf, or gift wrap",
+      "Special tailors sew old wraps into winter curtains",
+      "People hang the empty cloth outdoors until January",
+      "Families wash and return it inside the gift box"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Furoshiki has been practiced in Japan for over 1,200 years—producing zero holiday wrapping trash!"
+  },
+  {
+    "id": "q058",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In several cities, leftover natural Christmas trees collected in January get donated to zoos! Which animals love playing with and crunching them?",
+    "options": [
+      "Penguins and Arctic sea lions",
+      "Flamingos and tropical parrots",
+      "Elephants, goats, and big cats",
+      "Hippos and desert tortoises"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Elephants toss and snack on untreated spruce trees, while lions love the fresh pine scent!"
+  },
+  {
+    "id": "q059",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Many people assume 'Xmas' is lazy texting slang. What is the real 1,000-year-old origin of the 'X' in 'Xmas'?",
+    "options": [
+      "It is the Greek letter Chi for Christos",
+      "Victorian postmen used 'X' to save stamp ink",
+      "Railroad clerks invented 'Xmas' for short train tickets",
+      "Early newspaper printers wanted shorter holiday headlines"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: The Anglo-Saxon Chronicle from the year 1021 already used 'XPmas' shorthand—almost 1,000 years before smartphones!"
+  },
+  {
+    "id": "q060",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "If your friend texts you in December: 'I am completely snowed under this week!', what does 'snowed under' mean?",
+    "options": [
+      "Feeling freezing cold while waiting for a bus",
+      "Buried under way too much work or homework",
+      "Stuck indoors because snow blocked the front door",
+      "Disappointed that winter plans were canceled"
+    ],
+    "correctIndex": 1,
+    "explanation": "Being 'snowed under' means having an overwhelming pile of tasks, essays, or tests at once."
+  },
+  {
+    "id": "q061",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "If someone warns you: 'Careful—you're walking on thin ice!', what are they trying to tell you?",
+    "options": [
+      "You should skate faster before the sun sets",
+      "One more mistake could get you into trouble",
+      "Your joke fell flat and nobody laughed",
+      "Your winter boots are unsafe on frozen sidewalks"
+    ],
+    "correctIndex": 1,
+    "explanation": "Just like frozen lake ice can crack any second, 'on thin ice' warns you are in a risky situation!"
+  },
+  {
+    "id": "q062",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Why does the old proverb say 'Don't look a gift horse in the mouth'?",
+    "options": [
+      "Checking teeth reveals a horse's age and price",
+      "Hungry horses refused carrots on New Year's Day",
+      "Ancient kings hid gold coins inside wooden horses",
+      "Horses bite strangers during cold winter months"
+    ],
+    "correctIndex": 0,
+    "explanation": "Checking the value of a free gift is rude—in Hungarian: 'Ajándék lónak ne nézd a fogát!'"
+  },
+  {
+    "id": "q063",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Look closely at 'quite' vs 'quiet', and 'dessert' vs 'desert'. Which sentence uses ALL four words or pairs accurately?",
+    "options": [
+      "The snowy village was quite quiet during dessert.",
+      "Please stay quite inside the ice cream desert shop.",
+      "We ate a quiet large cake for holiday desert.",
+      "The snowy village was quiet quite during desert."
+    ],
+    "correctIndex": 0,
+    "explanation": "Memory trick: 'dessert' has TWO 's's for Super Sweet; 'quiet' (silent) ends in -ET, 'quite' (very/fairly) ends in -TE!"
+  },
+  {
+    "id": "q064",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "What does the English idiom 'to give someone the cold shoulder' mean?",
+    "options": [
+      "To lend your extra winter jacket to someone",
+      "To throw an icy snowball at a friend's back",
+      "To ignore someone deliberately or act unfriendly",
+      "To sit nearest the cold window at dinner"
+    ],
+    "correctIndex": 2,
+    "explanation": "Example: 'After the argument, Sam gave me the cold shoulder all week.'"
+  },
+  {
+    "id": "q065",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: I visit thousands of homes every December without knocking, and I have thousands of needles yet never sew a single stitch. What am I?",
+    "options": [
+      "An icicle on a roof",
+      "A Christmas pine tree",
+      "A winter hedgehog",
+      "A silver sewing kit"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wordplay: pine 'needles' share the exact same English word as sewing needles!"
+  },
+  {
+    "id": "q066",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Catalonia (Spain), children cover a smiley wooden log ('Tió de Nadal') with a blanket and 'feed' it orange peels before tapping it on Dec 24. What happens?",
+    "options": [
+      "Sweets and small treats appear under the blanket",
+      "Kids race their logs down snowy village hills",
+      "The family burns the log for New Year warmth",
+      "Parents hide school grades inside the bark"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: While kids sing and tap the cheerful log with sticks, parents sneak candies underneath the blanket!"
+  },
+  {
+    "id": "q067",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Denmark, families place the Christmas tree in the CENTER of the living room instead of against a wall. Why?",
+    "options": [
+      "Danish fireplaces sit in the center of homes",
+      "Windows in Denmark open inward during winter",
+      "It stops curious house cats from climbing curtains",
+      "Everyone holds hands and dances around the tree"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Danish trees often hold woven paper hearts ('julehjerter')—an invention credited to author Hans Christian Andersen!"
+  },
+  {
+    "id": "q068",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In the 1840s, German glassblowers in Lauscha invented shiny hollow glass ornaments ('baubles'). What older tree items did they replace?",
+    "options": [
+      "Dried autumn oak leaves dipped in gold",
+      "Colorful painted stones collected from rivers",
+      "Silver coins borrowed from town banks",
+      "Real apples, nuts, and cookies on branches"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Glassblowers coated thin glass spheres inside with silver nitrate so they sparkled magically by candlelight!"
+  },
+  {
+    "id": "q069",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In 1955, a US newspaper misprinted a store's 'Call Santa' phone number by one digit, ringing a top-secret military base! What did Colonel Shoup do?",
+    "options": [
+      "He had the newspaper office closed for a week",
+      "He told kids radar spotted Santa, starting NORAD Tracker",
+      "He sent military pilots out to check the sky",
+      "He disconnected all incoming public phone lines"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Nearly 70 years later, NORAD volunteers STILL answer over 100,000 calls and track Santa online every Christmas Eve!"
+  },
+  {
+    "id": "q070",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: According to an old 1670 German legend, why did a Cologne cathedral choirmaster bend white sugar sticks into hooked 'candy canes'?",
+    "options": [
+      "To stir steaming mugs of spiced apple cider",
+      "To keep restless children quiet during long services",
+      "To imitate curved sled runners at winter markets",
+      "To hang cooling sugar sticks neatly on drying wires"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Pure white sugar sticks came first—the famous red-and-white peppermint stripes only appeared around 1900!"
+  },
+  {
+    "id": "q071",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why does a sealed glass bottle of juice crack if forgotten outside in freezing December weather?",
+    "options": [
+      "Freezing wind shakes glass at resonant frequencies",
+      "Water expands by 9% when freezing into ice",
+      "Glass shrinks faster than metal bottle caps",
+      "Fruit sugar releases gas bubbles below zero degrees"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Because ice expands and becomes less dense than liquid water, ice floats—protecting fish beneath frozen lakes!"
+  },
+  {
+    "id": "q072",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why can wild polar bears and wild penguins NEVER meet in nature for a winter snowball fight?",
+    "options": [
+      "Polar bears live North, penguins live South",
+      "Ocean currents keep them separated by giant cliffs",
+      "Penguins swim south to warm islands in autumn",
+      "Polar bears sleep underground all through December"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: 'Arctic' comes from Greek 'arktos' (bear), while 'Antarctic' literally means 'opposite the bear' (no bears)!"
+  },
+  {
+    "id": "q073",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "How do Emperor penguins survive -40°C Antarctic blizzards without freezing solid?",
+    "options": [
+      "They dig deep tunnels under warm volcanic cliffs",
+      "Their feathers generate static warmth in strong winds",
+      "They hibernate motionless for two winter months",
+      "They huddle tightly and rotate into the warm center"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Inside a tight penguin huddle, temperatures can climb above +25°C while outside winds howl at 150 km/h!"
+  },
+  {
+    "id": "q074",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "What two older English words combined centuries ago to form the word 'holiday'?",
+    "options": [
+      "'Home' and 'Day'",
+      "'Harvest' and 'Day'",
+      "'Happy' and 'Day'",
+      "'Holy' and 'Day'"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Just like 'breakfast' came from 'break + fast', 'holiday' originally meant 'holy day'—a sacred day off work!"
+  },
+  {
+    "id": "q075",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Which sentence uses the idiom 'to break the ice' accurately?",
+    "options": [
+      "A quick guessing game helped break the ice at the class party.",
+      "Santa's heavy sleigh broke the ice on the frozen river.",
+      "Turning up the heater broke the ice on our bedroom window.",
+      "We used a wooden spoon to break the ice inside the cold punch bowl."
+    ],
+    "correctIndex": 0,
+    "explanation": "As an idiom, 'break the ice' means easing awkwardness so strangers feel relaxed and start talking!"
+  },
+  {
+    "id": "q076",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: What goes up and down without ever taking a single step—helping you decorate high branches or jump ahead in this game?",
+    "options": [
+      "A tall brick chimney",
+      "A wooden ladder",
+      "A falling snowflake",
+      "A snowy mountain road"
+    ],
+    "correctIndex": 1,
+    "explanation": "A ladder stretches up and down across levels while standing totally still!"
+  },
+  {
+    "id": "q077",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: What kind of tree can you easily carry right in the middle of your hand—even in December?",
+    "options": [
+      "A tall palm tree",
+      "A paper birch twig",
+      "A frosted oak leaf",
+      "A tiny bonsai pine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: It's a classic English pun—the flat inner center of your hand is also called your 'palm'!"
+  },
+  {
+    "id": "q078",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: What gets wetter and wetter the more it dries—especially after kids come inside from a snowball fight?",
+    "options": [
+      "A hot fireplace",
+      "A wool sweater",
+      "A bath towel",
+      "A winter radiator"
+    ],
+    "correctIndex": 2,
+    "explanation": "When a towel dries wet hands and mittens, the towel itself absorbs all the water!"
+  },
+  {
+    "id": "q079",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Fun Fact: How many days are actually in 'The Twelve Days of Christmas'—and when does the first day start?",
+    "options": [
+      "December 13 to 24, counting down to Christmas Eve",
+      "December 20 to 31, ending on New Year's Eve",
+      "December 1 to 12, before school holidays begin",
+      "December 25 to January 5, starting ON Christmas Day"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Historically, the Twelve Days of Christmas start ON December 25 and lead up to Epiphany on January 6!"
+  },
+  {
+    "id": "q080",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Austria and Southern Germany, horned 'Krampus' figures march alongside St. Nicholas in early December. What is a traditional Krampus mask carved from?",
+    "options": [
+      "Cast bronze from village workshops",
+      "Solid wood sculpted by hand",
+      "Painted heavy leather and stiff cardboard",
+      "Hardened dark clay baked in kilns"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Traditional wooden Krampus masks take skilled artisans up to 60 hours to carve and paint!"
+  },
+  {
+    "id": "q081",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Hungary, 'Luca széke' (Lucy's chair) was started on December 13 and built slowly over 12 days. What Hungarian saying came from this?",
+    "options": [
+      "'Gyors, mint a téli szél'",
+      "'Fényes, mint a karácsonyi csillag'",
+      "'Fehér, mint az első hó'",
+      "'Lassan készül, mint a Luca széke'"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Only one tiny piece of the stool could be carved each day until Dec 24!"
+  },
+  {
+    "id": "q082",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In New Zealand, the Pohutukawa tree blooms with brilliant bright-red flowers every December. What is its popular nickname?",
+    "options": [
+      "The Pacific Summer Holly",
+      "The Southern Winter Maple",
+      "The New Zealand Christmas Tree",
+      "The Crimson Island Pine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: While Europeans picture snowy green pines, Kiwis see bright crimson summer blossoms by the ocean!"
+  },
+  {
+    "id": "q083",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Scotland, New Year's Eve ('Hogmanay') features 'first-footing': the first visitor after midnight brings coal, shortbread, or salt. What does the coal symbolize?",
+    "options": [
+      "Warmth for the household fire",
+      "Long winter nights ahead",
+      "Hard work in coal mines",
+      "Dark skies before spring"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Coal stood for warmth, shortbread for food, and salt for good fortune in the coming year!"
+  },
+  {
+    "id": "q084",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Fun Fact: Which classic holiday song holds the Guinness World Record as the best-selling physical single of ALL TIME (over 50 million copies)?",
+    "options": [
+      "All I Want for Christmas Is You",
+      "Last Christmas by Wham!",
+      "White Christmas by Bing Crosby",
+      "Jingle Bell Rock by Bobby Helms"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Released in 1942 during World War II, Bing Crosby's 'White Christmas' became an emotional favorite for soldiers far from home!"
+  },
+  {
+    "id": "q085",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why did early Christians in 4th-century Rome choose December 25 to celebrate Christmas, right around ancient Winter Solstice festivals?",
+    "options": [
+      "Roman census stones recorded December 25 specifically",
+      "December 25 was the only official Roman baker holiday",
+      "Heavy snow always fell in Rome on December 25",
+      "It symbolized new light returning after dark winter"
+    ],
+    "correctIndex": 3,
+    "explanation": "Connecting the celebration to the turning point when days start lengthening made 'light returning' a powerful winter symbol!"
+  },
+  {
+    "id": "q086",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Why do we see tiny white clouds coming out of our mouths on freezing December mornings?",
+    "options": [
+      "Cold air freezes nitrogen gas around your lips",
+      "Warm lung moisture condenses into tiny water droplets",
+      "Carbon dioxide turns white below zero degrees",
+      "Dry winter wind creates mist from saliva"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: You literally exhale a miniature cloud—the exact same condensation process that makes clouds in the sky!"
+  },
+  {
+    "id": "q087",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: How do scientists working at the South Pole in Antarctica actually receive their Christmas packages and fresh fruit in December?",
+    "options": [
+      "By husky sled teams crossing frozen sea ice",
+      "By ski-equipped cargo planes landing in summer",
+      "They wait until April when winter ice melts",
+      "By giant submarines breaking through thick ice"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: December is 24-hour bright daylight SUMMER in Antarctica, so LC-130 ski-planes can land right on snow runways!"
+  },
+  {
+    "id": "q088",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Fun Fact: What medieval British warm drink—originally made for wealthy nobles with hot milk, ale, eggs, and spices—inspired modern 'eggnog'?",
+    "options": [
+      "Ginger broth",
+      "Spiced posset",
+      "Winter cider",
+      "Honey mead"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Eggs, cream, and nutmeg were expensive luxuries centuries ago—so drinking eggnog toasted wealth and good health!"
+  },
+  {
+    "id": "q089",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In 1839, German pastor Johann Hinrich Wichern built the first modern Advent wreath in Hamburg. What everyday object did he use as the ring?",
+    "options": [
+      "A giant copper soup pot rim",
+      "A woven willow garden basket",
+      "An old wooden wagon wheel",
+      "A bent iron blacksmith hoop"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: He placed 24 candles on a big wooden cartwheel so children at his home could count down every day until Christmas!"
+  },
+  {
+    "id": "q090",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: The bright red parts of a poinsettia ('mikulásvirág') look like giant flower petals—yet botanically, what are they really?",
+    "options": [
+      "Colored modified leaves around tiny yellow flowers",
+      "Swollen red berries before they drop seeds",
+      "Thick winter roots growing above the soil",
+      "Thin dried seed pods painted by sunlight"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Those bright red 'bracts' are leaves! Look closely in the very center to spot the tiny real yellow flowers."
+  },
+  {
+    "id": "q091",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Why did cute red-breasted robin birds become one of the most common pictures on British Christmas cards in the 1860s?",
+    "options": [
+      "Robins sing carol melodies during cold frost",
+      "Queen Victoria kept pet robins at Windsor Castle",
+      "Victorian postmen wore bright red coats nicknamed 'Robins'",
+      "Robins only visit British gardens during late December"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Because Victorian mail carriers wore red tunics and delivered holiday cards, artists drew cheerful robins carrying envelopes!"
+  },
+  {
+    "id": "q092",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Which word does NOT belong in this winter weather group: blizzard, frost, sleet, chimney?",
+    "options": [
+      "sleet",
+      "chimney",
+      "blizzard",
+      "frost"
+    ],
+    "correctIndex": 1,
+    "explanation": "Blizzard (heavy snowstorm), frost (frozen ice coating), and sleet (icy rain/snow mix) are all winter weather; a chimney is part of a roof!"
+  },
+  {
+    "id": "q093",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "If someone says 'I got cold feet right before going on stage for the Christmas concert', what happened?",
+    "options": [
+      "They forgot to wear thick wool socks indoors",
+      "They slipped on an icy school staircase outside",
+      "They stood near an open frosty stage door",
+      "They suddenly felt nervous and scared to perform"
+    ],
+    "correctIndex": 3,
+    "explanation": "In English, 'get cold feet' means losing courage right before a big performance, speech, or event!"
+  },
+  {
+    "id": "q094",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Look at the word 'priceless'. If a child's handmade holiday painting is called 'priceless', what does that mean?",
+    "options": [
+      "Free to download from an online gallery",
+      "Worth zero money so nobody would buy it",
+      "Too special and valuable for money to replace",
+      "Missing a price tag inside a craft store"
+    ],
+    "correctIndex": 2,
+    "explanation": "Be careful! 'Worthless' = zero value, while 'priceless' = SO valuable that no money can buy it!"
+  },
+  {
+    "id": "q095",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "If your friend texts 'Sorry, I'm feeling under the weather today', what does that mean?",
+    "options": [
+      "It is pouring rain outside their bedroom window",
+      "They feel slightly sick or tired today",
+      "Their phone weather app stopped updating temperatures",
+      "They are standing underneath an umbrella outside"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Sailors originally went below deck 'under the weather' when feeling seasick during ocean storms!"
+  },
+  {
+    "id": "q096",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Which negative prefix correctly turns 'grateful' (thankful) into its exact opposite?",
+    "options": [
+      "ingrateful",
+      "ungrateful",
+      "imgrateful",
+      "disgrateful"
+    ],
+    "correctIndex": 1,
+    "explanation": "Correct: 'ungrateful'! Example: 'Complaining when someone cooked a whole holiday feast seems ungrateful.'"
+  },
+  {
+    "id": "q097",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Fun Fact: Traditional German 'Stollen' fruit bread is covered in thick white powdered sugar. What does its folded white shape symbolize?",
+    "options": [
+      "A baby wrapped snugly in a white blanket",
+      "A white winter dove flying over snow",
+      "A snowy mountain road across the Alps",
+      "A frosty wooden roof in old Dresden"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Dresden bakers have held giant Stollen festivals for centuries—their record loaf weighed over 3,800 kilograms!"
+  },
+  {
+    "id": "q098",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Fun Fact: Why was Christmas briefly BANNED by law in England (1647) and Boston (1659–1681)?",
+    "options": [
+      "Kings wanted extra factory workdays during December",
+      "Paper shortages stopped greeting cards from printing",
+      "Severe blizzards forced towns to cancel gatherings",
+      "Puritan leaders opposed noisy feasts and holiday games"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: In 1659 Boston, citizens could actually be fined five shillings just for feasting or taking Christmas Day off work!"
+  },
+  {
+    "id": "q099",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Who made indoor decorated Christmas trees suddenly super fashionable across Britain and America in 1848?",
+    "options": [
+      "Author Charles Dickens in London",
+      "Queen Victoria and Prince Albert",
+      "Inventor Alexander Graham Bell",
+      "Explorer Captain James Cook"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: When an 1848 London newspaper printed a drawing of Queen Victoria and her German husband Prince Albert around a tree, everyone copied them!"
+  },
+  {
+    "id": "q100",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Why was shiny silver tinsel in the 1940s–1960s later replaced with modern aluminum-coated plastic film?",
+    "options": [
+      "Modern film reflects colored light twice as brightly",
+      "Glass factories stopped cutting thin metallic ribbons",
+      "Old silver foil faded quickly near warm lamps",
+      "Early heavy tinsel actually contained toxic lead metal"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Real hammered silver tinsel came first in 1610 Germany, then cheap lead foil, and finally safe lightweight mylar!"
+  },
+  {
+    "id": "q101",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: 'Christmas Island' in the Indian Ocean was named simply because it was spotted on Dec 25, 1643. What famous natural event happens there each year?",
+    "options": [
+      "Tropical snow falls briefly on its volcano peak",
+      "Giant whales gather around its southern lighthouse",
+      "Over 50 million red crabs migrate to sea",
+      "Blue fireflies light up the entire coastline"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: The island even builds special 'crab bridges' over highways so 50 million red crabs can cross safely!"
+  },
+  {
+    "id": "q102",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Wales, 'Mari Lwyd' is a centuries-old midwinter custom where singers carry a decorated horse skull door-to-door. What do they do at each door?",
+    "options": [
+      "Perform silent lantern dances in front gardens",
+      "Paint lucky white chalk marks on doorframes",
+      "Trade funny improvised rhyming battles for snacks",
+      "Count how many sheep survived early winter storms"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Homeowners and the Mari Lwyd crew trade witty Welsh rhymes through the closed door until the guests win entry for treats!"
+  },
+  {
+    "id": "q103",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why do static electricity shocks ('zap!') happen much more often in heated winter rooms than in humid summer weather?",
+    "options": [
+      "Dry indoor air cannot carry away electric charges",
+      "Cold outdoor wind charges rubber shoe soles",
+      "Wool holiday sweaters create strong magnetic fields",
+      "Metal doorknobs conduct stronger currents below 10°C"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Humid summer air gently leaks static charges away continuously—dry heated winter air traps charges until *ZAP*!"
+  },
+  {
+    "id": "q104",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why does hot cinnamon tea or gingerbread taste surprisingly bland when your nose is blocked by a winter cold?",
+    "options": [
+      "Cold tongues lose their sweet taste buds temporarily",
+      "Warm steam numbs taste receptors inside your mouth",
+      "Most food flavor actually comes from your nose",
+      "Winter tea leaves release fewer oils in winter"
+    ],
+    "correctIndex": 2,
+    "explanation": "Your tongue detects sweet, salty, sour, bitter, and umami—your NOSE creates cinnamon, chocolate, and orange flavors!"
+  },
+  {
+    "id": "q105",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "In English, what is the exact opposite of 'generous' (happy to share freely)?",
+    "options": [
+      "clumsy",
+      "noisy",
+      "stingy",
+      "gloomy"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Stingy' means unwilling to share money, food, or help—just like Ebenezer Scrooge before his change of heart!"
+  },
+  {
+    "id": "q106",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "What does the English phrase 'to ring in the New Year' literally come from?",
+    "options": [
+      "Giving shiny gold rings on January morning",
+      "Ringing church bells at midnight on Dec 31",
+      "Calling distant relatives on the telephone at midnight",
+      "Drawing rings around December 31 on calendars"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Tennyson's 1850 poem 'Ring Out, Wild Bells' celebrated bells ringing out the old year and ringing in the new!"
+  },
+  {
+    "id": "q107",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In the 1990 movie 'Home Alone', where was Kevin's family flying for Christmas when they accidentally left him behind?",
+    "options": [
+      "Rome, Italy",
+      "Paris, France",
+      "London, England",
+      "Miami, Florida"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: In 'Home Alone 2', they mixed up flights again and Kevin ended up in New York while his family landed in Miami!"
+  },
+  {
+    "id": "q108",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In the 2000 film 'How the Grinch Stole Christmas', where does the grumpy green Grinch live overlooking Whoville?",
+    "options": [
+      "Deep beneath frozen Lake Whoville",
+      "Inside a hollow evergreen forest",
+      "High up on Mount Crumpit",
+      "Inside an abandoned toy factory"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Dr. Seuss wrote the original Grinch book in 1957—and said he got the idea after looking grumpily in the mirror on Dec 26!"
+  },
+  {
+    "id": "q109",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In the animated movie 'Klaus' (2019), a lazy postman gets sent to a frozen island town called Smeerensburg. Who helps him deliver toys?",
+    "options": [
+      "A runaway circus reindeer",
+      "A retired sailing captain",
+      "A grumpy village mayor",
+      "A quiet giant woodsman toy-maker"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: 'Klaus' was animated in Spain using hand-drawn 2D drawings blended with smart 3D lighting—winning 7 Annie Awards!"
+  },
+  {
+    "id": "q110",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Which country invented the classic gingerbread house tradition in the early 1800s—likely inspired by the Brothers Grimm fairy tale 'Hansel and Gretel'?",
+    "options": [
+      "Switzerland",
+      "Sweden",
+      "Germany",
+      "Austria"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: German bakers ('Lebkuchenbäcker') began crafting intricate fairy-tale candy houses right after the Grimm story became famous!"
+  },
+  {
+    "id": "q111",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In Italy, what tall dome-shaped sweet Christmas bread—packed with raisins and candied orange peel—takes up to 3 days to rise and bake?",
+    "options": [
+      "Cannoli",
+      "Panettone",
+      "Tiramisu",
+      "Focaccia"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Panettone comes from Milan, and its gentle sourdough yeast makes it stay fluffy for weeks!"
+  },
+  {
+    "id": "q112",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In France, what traditional Christmas dessert is shaped and decorated with chocolate icing to look like a real wooden fireplace log?",
+    "options": [
+      "Tarte Tatin",
+      "Mille-feuille",
+      "Crème brûlée",
+      "Bûche de Noël"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: 'Bûche de Noël' (Yule Log) replaced the old tradition of burning a real giant oak log in the fireplace!"
+  },
+  {
+    "id": "q113",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In Britain, families eat 'mince pies' at Christmas. Surprising Fun Fact: what ingredient is NO LONGER inside modern sweet mince pies?",
+    "options": [
+      "Apple pieces",
+      "Warm nutmeg",
+      "Dried raisins",
+      "Real minced meat"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Centuries ago, mince pies really did contain spiced minced beef or mutton—today they're purely sweet dried fruit!"
+  },
+  {
+    "id": "q114",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In the famous 1892 ballet 'The Nutcracker', who composed the magical music featuring 'Dance of the Sugar Plum Fairy'?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Pyotr Ilyich Tchaikovsky",
+      "Johann Sebastian Bach"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Tchaikovsky secretly used a brand-new French keyboard instrument called the 'celesta' so rival composers wouldn't copy its bell sound first!"
+  },
+  {
+    "id": "q115",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Why did Mariah Carey's hit 'All I Want for Christmas Is You' (1994) take only about 15 minutes to compose?",
+    "options": [
+      "She copied an old 1950s radio jingle",
+      "Her record label gave her a strict deadline",
+      "A computer program generated the chord sequence",
+      "She and Walter Afanasieff improvised it effortlessly"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: It was originally recorded in August—she put up a fake Christmas tree in the summer studio to get in the mood!"
+  },
+  {
+    "id": "q116",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In New York City, what happens to the giant 23-meter Rockefeller Center Christmas tree every January since 2007?",
+    "options": [
+      "It is floated down the Hudson River",
+      "It is replanted inside Central Park permanently",
+      "It becomes timber to build real homes",
+      "It is carved into souvenir wooden pencils"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Habitat for Humanity mills the famous spruce into solid lumber to build affordable houses for families!"
+  },
+  {
+    "id": "q117",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In the tiny town of Christmas, Florida (USA), why do thousands of people mail their holiday cards there each December?",
+    "options": [
+      "Because Florida postmen deliver letters by boat",
+      "Stamps cost half price inside small towns",
+      "Every envelope gets a free orange sticker",
+      "To get the official 'Christmas, FL' postmark"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: There are real towns named Christmas (Florida), Santa Claus (Indiana), and North Pole (Alaska)!"
+  },
+  {
+    "id": "q118",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In Germany, the world's largest advent calendar is sometimes built across the 24 windows of what type of building?",
+    "options": [
+      "A glass train station",
+      "A mountain ski lodge",
+      "An old wooden windmill",
+      "A historic town hall"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Gengenbach in Germany turns its 24-window historic town hall into a giant glowing Advent calendar every December!"
+  },
+  {
+    "id": "q119",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In the UK, roughly what percentage of Christmas dinner turkeys are actually eaten on December 25 vs. leftover days?",
+    "options": [
+      "Britain eats roughly 10 million turkeys every Christmas",
+      "Turkey wasn't even served at British dinners until 1995",
+      "Only royal palaces serve roast turkey in England",
+      "British families eat roast goose exclusively instead"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: King Henry VIII was reportedly the first English monarch to eat turkey in the 1500s—before that, wealthy people ate peacock or swan!"
+  },
+  {
+    "id": "q120",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Venezuela, families gather to prepare 'hallacas' together at Christmas. What is an 'hallaca'?",
+    "options": [
+      "A spiced hot apple cider",
+      "A crispy fried pastry rolled in cinnamon",
+      "A round honey cake baked in clay pots",
+      "Corn dough stuffed with meat in plantain leaves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Making hallacas takes a whole family assembly line—one person spreads dough, another adds fillings, another ties the leaves!"
+  },
+  {
+    "id": "q121",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Sweden, millions of families sit down together at 3:00 p.m. on Christmas Eve to watch what surprising TV program every single year since 1959?",
+    "options": [
+      "A cooking show starring royal palace chefs",
+      "An old black-and-white comedy about skiers",
+      "A live ice-skating championship from Stockholm",
+      "A classic Disney Donald Duck cartoon special"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: 'Kalle Anka' (Donald Duck) gets up to 40% of Sweden's entire population watching at the exact same hour every Dec 24!"
+  },
+  {
+    "id": "q122",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: How fast did the world's fastest recorded gift-wrapper wrap an ordinary shirt-sized cardboard box in 2019?",
+    "options": [
+      "Nearly 3 minutes with double tape",
+      "Just over 24 seconds cleanly",
+      "Around 1 minute and 45 seconds",
+      "About 55 seconds using cloth ribbon"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Using pre-cut paper, clever folds, and zero wasted tape, speed wrappers finish a neat box in under half a minute!"
+  },
+  {
+    "id": "q123",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why are fake plastic Christmas trees usually made from PVC plastic—and how many years must you reuse one to beat a local real tree environmentally?",
+    "options": [
+      "Plastic trees beat real trees immediately",
+      "Just 1 or 2 years of reuse",
+      "Exactly 3 winters in dry storage",
+      "Roughly 10 to 20 years of reuse"
+    ],
+    "correctIndex": 3,
+    "explanation": "Real tree farms replant 1–3 seedlings for every harvested tree, absorbing carbon while growing!"
+  },
+  {
+    "id": "q124",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why do modern LED Christmas tree lights use up to 80–90% less electricity than old glass bulb strings?",
+    "options": [
+      "LED wires carry lower voltage from sockets",
+      "LED lights blink off faster than eyes notice",
+      "Old bulbs wasted energy making heat instead of light",
+      "LEDs store solar energy inside plastic caps"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because LEDs stay cool to the touch, they also dramatically lower fire risk on dry pine trees!"
+  },
+  {
+    "id": "q125",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In 1916, Antarctic explorer Ernest Shackleton's crew were trapped on drifting ice floes—yet still celebrated midwinter. Remarkably, how many of his 27 men survived?",
+    "options": [
+      "Only 12 men returned safely",
+      "Exactly 20 men reached South Georgia",
+      "All 27 crew members survived",
+      "Half the crew stayed until spring"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Songs, improvised games, and Shackleton's calm leadership kept morale alive until every single crew member was rescued!"
+  },
+  {
+    "id": "q126",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: What is the highest-grossing animated Christmas movie at the worldwide box office?",
+    "options": [
+      "The Polar Express (2004)",
+      "Arthur Christmas (2011)",
+      "A Christmas Carol (2009)",
+      "The Grinch (2018 Illumination film)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Illumination's 2018 animated 'The Grinch' earned over $520 million worldwide!"
+  },
+  {
+    "id": "q127",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In the animated movie 'The Polar Express', what does the mysterious train conductor punch into each child's golden ticket?",
+    "options": [
+      "The North Pole arrival hour",
+      "A tiny snowflake stamp",
+      "A special personal word",
+      "Their exact seat number"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Hero Boy's ticket gets punched with 'BELIEVE', while Know-It-All gets 'LEARN'!"
+  },
+  {
+    "id": "q128",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In 'A Christmas Carol' by Charles Dickens, how many spirits visit grumpy Ebenezer Scrooge on Christmas Eve (including Jacob Marley)?",
+    "options": [
+      "Five spirits total",
+      "Four spirits total",
+      "Two spirits total",
+      "Three spirits total"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marley's ghost arrives first to warn Scrooge, followed by the Ghosts of Christmas Past, Present, and Yet to Come = 4 spirits!"
+  },
+  {
+    "id": "q129",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: How many points do almost all real snow crystal arms have, yet why are cut-out paper snowflakes often folded with 6 sides instead of 4 or 8?",
+    "options": [
+      "Paper tears less easily at 60 degrees",
+      "Because real frozen water crystals are hexagonal",
+      "Scissors cut straighter along six folded edges",
+      "Victorian schoolbooks forbade 8-sided paper stars"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nature builds 6-sided snowflakes every time because of H2O molecule geometry—so 6-sided paper snowflakes are scientifically accurate!"
+  },
+  {
+    "id": "q130",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Germany and Austria, Advent wreaths hold four candles lit one by one on Sundays. What do the four candles traditionally symbolize?",
+    "options": [
+      "North, South, East, and West",
+      "Gold, frankincense, myrrh, and silver",
+      "Hope, peace, joy, and love",
+      "Spring, summer, autumn, and winter"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each Sunday adds another flame as the darkest winter days lead toward Christmas!"
+  },
+  {
+    "id": "q131",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: You can catch me in December without using your hands, and if you catch me you might need tissues and hot tea. What am I?",
+    "options": [
+      "A flying snowball",
+      "A morning bus",
+      "A winter cold",
+      "A runaway sled"
+    ],
+    "correctIndex": 2,
+    "explanation": "In English, 'to catch a cold' means coming down with a sniffle or flu!"
+  },
+  {
+    "id": "q132",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: Where in the world does Christmas always arrive BEFORE Halloween, and December before November?",
+    "options": [
+      "At the North Pole",
+      "In the Southern Hemisphere",
+      "On a sailor's calendar",
+      "Inside an English dictionary"
+    ],
+    "correctIndex": 3,
+    "explanation": "Alphabetically, C (Christmas) comes before H (Halloween), and D (December) comes before N (November)!"
+  },
+  {
+    "id": "q133",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: What has a bright carrot nose, two coal eyes, wears a cozy scarf, and hopes the sun stays hidden behind thick clouds?",
+    "options": [
+      "An Arctic penguin",
+      "A sleepy elf",
+      "A baby reindeer",
+      "A garden snowman"
+    ],
+    "correctIndex": 3,
+    "explanation": "A snowman loves freezing cloudy weather so warm sunshine doesn't melt him!"
+  },
+  {
+    "id": "q134",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: I have four legs yet cannot walk, I hold plates of cookies and fish soup every December 24, yet never eat a bite. What am I?",
+    "options": [
+      "A dining table",
+      "A wooden rocking horse",
+      "A kitchen stove",
+      "A cozy armchair"
+    ],
+    "correctIndex": 0,
+    "explanation": "A dining table has four legs and holds the entire holiday feast without tasting a crumb!"
+  },
+  {
+    "id": "q135",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: What falls silently from gray December skies without ever getting hurt—even when landing on rocky mountains?",
+    "options": [
+      "Soft white snow",
+      "Pine tree cones",
+      "Heavy hail stones",
+      "Dry autumn leaves"
+    ],
+    "correctIndex": 0,
+    "explanation": "Soft snowflakes float gently down and never get bruised!"
+  },
+  {
+    "id": "q136",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: What has dozens of keys that open zero doors, plays 'Silent Night' beautifully, yet has no voice at all?",
+    "options": [
+      "A music box",
+      "A church bell",
+      "A brass padlock",
+      "A grand piano"
+    ],
+    "correctIndex": 3,
+    "explanation": "A piano has 88 black and white keys—none of which unlock a front door!"
+  },
+  {
+    "id": "q137",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: Which word is spelled WRONG in every single English dictionary?",
+    "options": [
+      "Chimney",
+      "Wrong",
+      "Mistletoe",
+      "Wreath"
+    ],
+    "correctIndex": 1,
+    "explanation": "Classic word trick: the word 'wrong' is literally spelled W-R-O-N-G in every dictionary!"
+  },
+  {
+    "id": "q138",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Riddle: If Santa's sleigh travels from London to New York carrying 5,000 gifts, what happens if one reindeer turns around halfway?",
+    "options": [
+      "The other reindeer keep pulling together",
+      "All clocks stop at midnight",
+      "Wait—this isn't possible!",
+      "The sleigh drops into the Atlantic"
+    ],
+    "correctIndex": 0,
+    "explanation": "Teamwork! Even if one reindeer gets tired, Dasher, Dancer, Prancer, and Vixen keep pulling together!"
+  },
+  {
+    "id": "q139",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: How many of Santa's traditional 9 reindeer names start with the letter 'D'?",
+    "options": [
+      "Only one (Dasher)",
+      "Three (Dasher, Dancer, Donner)",
+      "Four (Dasher, Dancer, Donner, Donder)",
+      "Two (Dasher and Dancer)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner, Blitzen, and Rudolph—3 start with 'D'!"
+  },
+  {
+    "id": "q140",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Which two reindeer names in the 1823 poem 'A Visit from St. Nicholas' actually came from the German/Dutch words for 'Thunder' and 'Lightning'?",
+    "options": [
+      "Comet and Cupid",
+      "Donner and Blitzen",
+      "Dancer and Vixen",
+      "Dasher and Prancer"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: 'Donner' (Donar/Thunder) and 'Blitzen' (Blitz/Lightning) came straight from German/Dutch words!"
+  },
+  {
+    "id": "q141",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Portugal, families enjoy 'Bolo Rei' (King's Cake) during Christmas and Epiphany. What surprise used to be baked inside—making whoever found it buy next year's cake?",
+    "options": [
+      "A dried broad bean",
+      "A silver sugar star",
+      "A tiny brass key",
+      "A whole raw walnut"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Just like French 'Galette des Rois', finding the hidden bean ('fava') makes you king for a day—and responsible for next year's cake!"
+  },
+  {
+    "id": "q142",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Argentina, families release glowing paper 'globos' into the warm night sky on Christmas Eve. What does this look similar to?",
+    "options": [
+      "Giant floating paper lanterns",
+      "Sparkling fireworks on rivers",
+      "Floating wooden boats with candles",
+      "Tiny colorful kites on string"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because December is warm summer in Argentina, families celebrate outdoors late at night watching lit lanterns drift across the sky!"
+  },
+  {
+    "id": "q143",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Slovakia and Eastern Hungary, some families used to throw a spoonful of sweet poppy-seed pudding ('mákos guba' / 'lokša') at the ceiling on Christmas Eve! Why?",
+    "options": [
+      "To test whether the plaster ceiling needed repair",
+      "To feed little winter spiders living in rafters",
+      "The more bits stuck, the richer the harvest",
+      "Children raced to catch falling drops in bowls"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Folklore said that if lots of the lucky pudding stuck up high, the family would enjoy a bountiful year!"
+  },
+  {
+    "id": "q144",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: What classic 1897 newspaper editorial answered an 8-year-old girl named Virginia O'Hanlon with the famous line 'Yes, Virginia, there is a Santa Claus'?",
+    "options": [
+      "The Chicago Tribune",
+      "The London Times",
+      "The Boston Globe",
+      "The New York Sun"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fun Fact: Journalist Francis Church's reply became the most reprinted English newspaper editorial in history!"
+  },
+  {
+    "id": "q145",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "Fun Fact: In the song 'Frosty the Snowman', what magical object brings Frosty to life when children place it on his head?",
+    "options": [
+      "A shiny silver crown",
+      "An old silk top hat",
+      "A golden winter bell",
+      "A knitted red scarf"
+    ],
+    "correctIndex": 1,
+    "explanation": "'There must have been some magic in that old silk hat they found!'"
+  },
+  {
+    "id": "q146",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In the 2003 comedy 'Elf', Buddy grows up at the North Pole thinking he is an elf. What are the 'four main food groups' according to Buddy?",
+    "options": [
+      "Cookies, cocoa, milk, and cinnamon rolls",
+      "Candy, candy canes, candy corns, and syrup",
+      "Turkey, potatoes, peas, and bread",
+      "Apples, nuts, honey, and gingerbread"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Will Ferrell famously ate so much sugary spaghetti with maple syrup during filming that he couldn't sleep for hours!"
+  },
+  {
+    "id": "q147",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why are traditional winter berries on holly bushes bright glossy red against dark spiky green leaves?",
+    "options": [
+      "Hungry winter birds spot bright red easily",
+      "Frost turns green summer berries bright scarlet",
+      "Red color absorbs more winter sunlight warmth",
+      "Snow reflections dye the berry skins red"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bright red fruit acts like a neon sign for winter birds—who eat the berries and spread holly seeds across the forest!"
+  },
+  {
+    "id": "q148",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "How do tiny chickadee and robin songbirds survive freezing -15°C December nights without freezing on tree branches?",
+    "options": [
+      "They fluff feathers to trap warm air pockets",
+      "They hide underwater beside warm river rocks",
+      "They build thick mud walls around their nests",
+      "They fly south to Spain every single evening"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Fluffing feathers doubles insulation—and chickadees can even lower their body temperature slightly overnight to save energy!"
+  },
+  {
+    "id": "q149",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: What unusual world record did 4,000 people in Germany break in 2010 when they stood together wearing red coats and white beards?",
+    "options": [
+      "The largest gathering of Santas ever",
+      "The fastest sleigh race in Europe",
+      "The tallest human pyramid in winter",
+      "The loudest choir singing Silent Night"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: Thousands of Santas regularly gather in cities like Derry, Liverpool, and Porto for charity 'Santa Runs' every December!"
+  },
+  {
+    "id": "q150",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: In ancient Rome, before Christmas existed, people celebrated 'Saturnalia' in mid-December by decorating homes with greenery and doing what playful role-swap?",
+    "options": [
+      "Adults attended school while kids taught classes",
+      "Masters served dinner to their own servants",
+      "Bakers gave away bread only at midnight",
+      "Soldiers traded armor for wooden farming tools"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Saturnalia also included exchanging small wax candles and clay dolls—ancient roots of winter gift-giving!"
+  },
+  {
+    "id": "q151",
+    "category": "Winter Science & History",
+    "level": "B1",
+    "question": "Why do icicles hanging from house roofs grow longer and sharper on sunny freezing afternoons?",
+    "options": [
+      "Sun melts roof snow which refreezes dripping down",
+      "Dry air freezes fog directly onto gutters",
+      "Cold clouds push frost upward along tiles",
+      "Wind carves solid roof snow into spikes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Warm sun melts snow slightly on dark shingles; as cold water drips off the freezing edge, thin layers freeze into sharp icicles!"
+  },
+  {
+    "id": "q152",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: Why do pine trees smell so fresh and 'Christmasy' when brought indoors into a warm room?",
+    "options": [
+      "Roots drink sweet tap water and make perfume",
+      "Dry carpets react with green pine needles",
+      "Warm air releases natural pine oils ('pinene')",
+      "Indoor electric lights warm sap into honey"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: That fresh forest scent comes from natural aromatic molecules called terpenes (like alpha-pinene)!"
+  },
+  {
+    "id": "q153",
+    "category": "Christmas Movies, Music & Food",
+    "level": "B1",
+    "question": "In 1984, dozens of British and Irish pop stars recorded 'Do They Know It's Christmas?' (Band Aid) in 24 hours. Why did they make the song?",
+    "options": [
+      "To promote a charity winter football match",
+      "To raise emergency money for famine relief",
+      "To break Bing Crosby's vinyl sales record",
+      "To celebrate London's 100th electric tree"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: It raised millions of pounds for Ethiopia and inspired the massive 1985 Live Aid concerts!"
+  },
+  {
+    "id": "q154",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "If someone tells you 'We only see each other once in a blue moon', how often do they meet?",
+    "options": [
+      "Very rarely indeed",
+      "Every single full moon",
+      "Once every Tuesday",
+      "Every winter solstice"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fun Fact: A real 'blue moon' happens when two full moons occur in the same calendar month—only once every 2.7 years!"
+  },
+  {
+    "id": "q155",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "What does the English phrase 'to wrap up warm' mean when your mom calls out at the front door?",
+    "options": [
+      "Drink hot cocoa before leaving home",
+      "Finish wrapping Christmas gifts quickly",
+      "Put on a warm coat and scarf",
+      "Close the living room windows tightly"
+    ],
+    "correctIndex": 2,
+    "explanation": "'Wrap up warm before you go outside!' simply means layer up with warm winter clothes!"
+  },
+  {
+    "id": "q156",
+    "category": "Christmas Riddles & Wordplay",
+    "level": "B1",
+    "question": "Which sentence uses the word 'tradition' accurately?",
+    "options": [
+      "Running fast in gym class means following old tradition.",
+      "Buying a bus ticket on Monday morning is a tradition.",
+      "She dropped her glass mug on the floor by tradition.",
+      "Baking gingerbread together every December is our family tradition."
+    ],
+    "correctIndex": 3,
+    "explanation": "A tradition is a special custom or activity passed down and repeated year after year."
+  },
+  {
+    "id": "q157",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: How tall was the tallest Christmas tree ever displayed in the world (erected in Seattle in 1950)?",
+    "options": [
+      "About 40 meters tall",
+      "Around 25 meters tall",
+      "An astonishing 67 meters tall",
+      "Roughly 15 meters tall"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: That 67-meter (221-foot) Douglas fir was almost as tall as a 20-story apartment building!"
+  },
+  {
+    "id": "q158",
+    "category": "World Traditions",
+    "level": "B1",
+    "question": "In Germany, when is the traditional 'Nikolaus' chocolate or mandarin orange hidden inside polished boots?",
+    "options": [
+      "On November 30 evening",
+      "On December 5 night",
+      "On December 24 morning",
+      "On January 5 midnight"
+    ],
+    "correctIndex": 1,
+    "explanation": "Just like in Hungary, kids clean their boots on the evening of December 5 for St. Nicholas Day on December 6!"
+  },
+  {
+    "id": "q159",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: What popular red-and-white snack was NOT invented in Europe—and actually got its striped look in America around 1900?",
+    "options": [
+      "Chocolate coins",
+      "Striped candy canes",
+      "Sugar plums",
+      "Gingerbread men"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fun Fact: Plain white sugar sticks existed for centuries, while peppermint flavor and red stripes became famous in the USA around 1900!"
+  },
+  {
+    "id": "q160",
+    "category": "Christmas Fun Facts",
+    "level": "B1",
+    "question": "Fun Fact: What unusual holiday gift did France give to the United States in 1886—often joked about as the 'biggest Christmas/holiday unwrap ever'?",
+    "options": [
+      "A golden steam train",
+      "The Eiffel Tower model",
+      "The Statue of Liberty",
+      "The Liberty Bell"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fun Fact: Shipped across the Atlantic in 214 wooden crates, the Statue of Liberty arrived as a giant gift of friendship!"
+  }
+]

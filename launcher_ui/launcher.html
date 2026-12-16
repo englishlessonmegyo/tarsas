@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karácsonyi Kígyós-Létrás — Tanári Alkalmazás</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      background: #f3f7f4;
+      color: #1b2a22;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .app-topbar {
+      background: linear-gradient(90deg, #1b5e20, #2e7d32, #8e1620);
+      color: #fff;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.22);
+      z-index: 10;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+    .status-pill {
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.18);
+    }
+    .status-pill.on { background: #16a34a; color: #fff; }
+    .status-pill.off { background: #475569; color: #fff; }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.1s ease, filter 0.12s ease;
+    }
+    .btn:hover:not(:disabled) { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-start { background: #16a34a; color: #fff; }
+    .btn-stop { background: #dc2626; color: #fff; }
+    .btn-gold { background: #f59e0b; color: #111827; }
+    .btn-light { background: rgba(255, 255, 255, 0.92); color: #1b2a22; }
+    .btn-dark { background: rgba(0, 0, 0, 0.32); color: #fff; border: 1px solid rgba(255, 255, 255, 0.25); }
+
+    .link-bar {
+      background: #fffbeb;
+      border-bottom: 1px solid #fde68a;
+      padding: 7px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+    }
+    .link-url {
+      font-family: Consolas, monospace;
+      font-weight: 700;
+      color: #0f5132;
+      background: #e8f5e9;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .main-area {
+      flex: 1;
+      position: relative;
+      background: #f3f7f4;
+      display: flex;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+      background: #f3f7f4;
+    }
+    .stopped-panel {
+      margin: auto;
+      text-align: center;
+      background: #fff;
+      padding: 36px 42px;
+      border-radius: 20px;
+      border: 2px solid #d5e3d8;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+      max-width: 500px;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="app-topbar">
+    <div class="brand">
+      <span>🎄 Karácsonyi Kígyós-Létrás</span>
+      <span id="srv-pill" class="status-pill off">⚫ Leállítva</span>
+    </div>
+    <div class="controls">
+      <button id="btn-start" class="btn btn-start" type="button">▶️ Szerver indítása</button>
+      <button id="btn-stop" class="btn btn-stop" type="button" disabled>⏹️ Szerver leállítása</button>
+      <button id="btn-proj" class="btn btn-gold" type="button" disabled>📽️ Kivetítő megnyitása</button>
+      <button id="btn-quit" class="btn btn-dark" type="button">🚪 Kilépés</button>
+    </div>
+  </header>
+
+  <div id="link-bar" class="link-bar hidden" style="flex-direction:column; align-items:stretch; gap:6px;">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <span><strong>📱 Diák link (telefonra / más hálózatról):</strong></span>
+        <span id="student-url" class="link-url">Alagút indítása...</span>
+        <span id="student-local" style="color:#64748b; font-size:0.8rem;"></span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <span id="tun-note" style="color:#92400e; font-size:0.82rem;"></span>
+        <button id="btn-copy-student" class="btn btn-light" style="padding:4px 10px; font-size:0.8rem;" type="button">📋 Diák link másolása</button>
+      </div>
+    </div>
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; border-top:1px dashed #fcd34d; padding-top:5px;">
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <span><strong>📽️ Kivetítő link (táblára):</strong></span>
+        <span id="projector-url" class="link-url" style="background:#e0f2fe; color:#075985;">...</span>
+        <span id="projector-pub" style="color:#64748b; font-size:0.8rem;"></span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <button id="btn-copy-proj" class="btn btn-light" style="padding:4px 10px; font-size:0.8rem;" type="button">📋 Kivetítő link másolása</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="main-area">
+    <div id="stopped-panel" class="stopped-panel">
+      <div style="font-size:3rem;">🎅🎄</div>
+      <h2 style="margin:10px 0 8px 0;">A játékszerver jelenleg áll</h2>
+      <p style="color:#5a6f63; margin-bottom:20px; line-height:1.5;">
+        Kattints az indítás gombra a szerver és az online publikus diáklink elindításához. Indulás után itt azonnal megjelenik a teljes tanári vezérlőpult!
+      </p>
+      <button id="btn-start-big" class="btn btn-start" style="font-size:1.05rem; padding:12px 24px;" type="button">
+        ▶️ Szerver indítása most
+      </button>
+    </div>
+
+    <iframe id="teacher-frame" class="hidden" title="Tanári Oldal"></iframe>
+  </main>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let wasRunning = false;
+    let lastStatus = null;
+
+    async function callApi(url, method = "GET") {
+      const res = await fetch(url, { method });
+      return res.json().catch(() => ({}));
+    }
+
+    async function refreshStatus() {
+      try {
+        const st = await callApi("/api/app/status");
+        lastStatus = st;
+        const running = Boolean(st.running);
+
+        $("srv-pill").textContent = running ? `🟢 Fut (Port ${st.port})` : "⚫ Leállítva";
+        $("srv-pill").className = "status-pill " + (running ? "on" : "off");
+
+        $("btn-start").disabled = running;
+        $("btn-stop").disabled = !running;
+        $("btn-proj").disabled = !running;
+
+        $("link-bar").classList.toggle("hidden", !running);
+        $("stopped-panel").classList.toggle("hidden", running);
+        $("teacher-frame").classList.toggle("hidden", !running);
+
+        if (running) {
+          if (!wasRunning) {
+            $("teacher-frame").src = st.teacherUrl;
+          }
+          const pub = st.publicUrl ? st.publicUrl + "/" : "";
+          const localBase = st.localUrl || ("http://localhost:" + st.port + "/");
+          $("student-url").textContent = pub || "⏳ Publikus alagút kapcsolódás...";
+          $("student-local").textContent = `(Helyi hálózaton: ${localBase})`;
+          $("projector-url").textContent = localBase + "kivetito";
+          $("projector-pub").textContent = pub ? `(Publikus: ${pub}kivetito)` : "";
+          $("tun-note").textContent = st.tunnelNote || "";
+        } else {
+          if (wasRunning) {
+            $("teacher-frame").src = "about:blank";
+          }
+        }
+        wasRunning = running;
+      } catch (_) {}
+    }
+
+    async function startServer() {
+      $("btn-start").disabled = true;
+      $("btn-start-big").disabled = true;
+      await callApi("/api/app/start", "POST");
+      setTimeout(refreshStatus, 250);
+    }
+
+    async function stopServer() {
+      $("btn-stop").disabled = true;
+      await callApi("/api/app/stop", "POST");
+      setTimeout(refreshStatus, 200);
+    }
+
+    $("btn-start").onclick = startServer;
+    $("btn-start-big").onclick = startServer;
+    $("btn-stop").onclick = stopServer;
+    $("btn-proj").onclick = () => callApi("/api/app/open-projector", "POST");
+    $("btn-quit").onclick = async () => {
+      await callApi("/api/app/quit", "POST");
+      window.close();
+    };
+
+    async function copyLink(url, btn, label) {
+      if (!url) return;
+      try {
+        await navigator.clipboard.writeText(url);
+        btn.textContent = "✅ Másolva!";
+        setTimeout(() => (btn.textContent = label), 1800);
+      } catch (_) {
+        prompt("Link:", url);
+      }
+    }
+
+    $("btn-copy-student").onclick = () => {
+      if (!lastStatus) return;
+      const u = lastStatus.publicUrl ? (lastStatus.publicUrl + "/") : lastStatus.localUrl;
+      copyLink(u, $("btn-copy-student"), "📋 Diák link másolása");
+    };
+
+    $("btn-copy-proj").onclick = () => {
+      if (!lastStatus) return;
+      const u = (lastStatus.localUrl || ("http://localhost:" + lastStatus.port + "/")) + "kivetito";
+      copyLink(u, $("btn-copy-proj"), "📋 Kivetítő link másolása");
+    };
+
+    refreshStatus();
+    setInterval(refreshStatus, 1800);
+  </script>
+</body>
+</html>

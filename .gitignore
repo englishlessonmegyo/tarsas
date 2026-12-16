@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.running_pids
+tunnel_url.txt
+data/state.json
+data/state.json.tmp

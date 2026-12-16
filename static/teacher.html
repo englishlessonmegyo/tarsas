@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanári Vezérlőpult — Karácsonyi Kígyós-Létrás</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="snow-bar">
+    <h1>👩‍🏫 Tanári Vezérlőpult <span id="t-round-pill" class="pill">1. kör</span></h1>
+    <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+      <span id="t-room-pill" class="pill ok">Szobakód: XMAS</span>
+      <button id="btn-copy-link" class="btn btn-sm btn-ghost" type="button">📋 Diák link másolása</button>
+      <a href="/kivetito" target="_blank" class="btn btn-sm btn-gold" style="text-decoration:none;">📽️ Kivetítő megnyitása</a>
+    </div>
+  </header>
+
+  <!-- LOGIN -->
+  <main id="t-login-screen" class="container">
+    <div class="card join-wrap">
+      <h2 style="margin-top:0;">🔐 Tanári belépés</h2>
+      <p style="color:var(--muted);">Add meg a tanári PIN kódot (alapértelmezett: <code>2026</code>).</p>
+      <form id="t-login-form">
+        <input id="t-pin" type="password" placeholder="Tanári PIN..." required style="margin-bottom:12px;" />
+        <div id="t-login-err" style="color:var(--red); font-weight:700; margin-bottom:10px;"></div>
+        <button class="btn btn-primary" style="width:100%;" type="submit">Belépés</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- DASHBOARD -->
+  <main id="t-dashboard" class="container hidden">
+    <!-- TOP CONTROLS -->
+    <div class="card" style="margin-bottom:14px; display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap;">
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <button id="btn-start" class="btn btn-primary" type="button">▶️ Játék indítása</button>
+        <button id="btn-pause" class="btn btn-ghost hidden" type="button">⏸️ Szünet</button>
+        <button id="btn-resume" class="btn btn-primary hidden" type="button">▶️ Folytatás</button>
+        <button id="btn-next-round" class="btn btn-blue" type="button">🔄 Új kör (ismétlés nélkül)</button>
+        <button id="btn-rebalance" class="btn btn-ghost" type="button">🎲 3 fős csapatok újrasorsolása</button>
+        <button id="btn-skip" class="btn btn-ghost" type="button">⏭️ Kör léptetése</button>
+      </div>
+      <label style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.88rem; cursor:pointer;">
+        <input id="chk-sound" type="checkbox" checked style="width:auto;" /> 🔔 Hangjelzés fülváltáskor
+      </label>
+    </div>
+
+    <!-- STATS -->
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div style="color:var(--muted); font-size:0.85rem; font-weight:700;">Csatlakozott diákok</div>
+        <div id="stat-students" class="stat-val">0</div>
+      </div>
+      <div class="stat-card">
+        <div style="color:var(--muted); font-size:0.85rem; font-weight:700;">3 fős csapatok</div>
+        <div id="stat-teams" class="stat-val">0</div>
+      </div>
+      <div class="stat-card">
+        <div style="color:var(--muted); font-size:0.85rem; font-weight:700;">Kérdésbank (maradék)</div>
+        <div id="stat-questions" class="stat-val">160 / 160</div>
+      </div>
+      <div class="stat-card">
+        <div style="color:var(--muted); font-size:0.85rem; font-weight:700;">Fókusz riasztások</div>
+        <div id="stat-alerts" class="stat-val" style="color:var(--red);">0</div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="students" type="button">👀 Diákok & Fókuszfigyelő</button>
+      <button class="tab-btn" data-tab="questions" type="button">📚 Összes kérdés (<span id="tab-q-total">160</span>)</button>
+      <button class="tab-btn" data-tab="teams" type="button">🏆 Csapatok & Játékmenet</button>
+      <button class="tab-btn" data-tab="settings" type="button">⚙️ Beállítások</button>
+    </div>
+
+    <!-- TAB: STUDENTS & FOCUS -->
+    <section id="tab-students" class="tab-panel">
+      <div class="game-grid" style="grid-template-columns: minmax(0, 1.4fr) minmax(300px, 0.9fr);">
+        <div class="card">
+          <h3 style="margin-top:0;">🧑‍🎓 Csatlakozott diákok élő állapota</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Diák</th>
+                  <th>Csapat</th>
+                  <th>Állapot / Fókusz</th>
+                  <th>Elhagyások</th>
+                  <th>Műveletek</th>
+                </tr>
+              </thead>
+              <tbody id="students-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <h3 style="margin:0;">🚨 Riasztási napló</h3>
+            <button id="btn-clear-alerts" class="btn btn-sm btn-ghost" type="button">Törlés</button>
+          </div>
+          <div id="alerts-list" style="max-height:520px; overflow-y:auto;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: QUESTION BANK -->
+    <section id="tab-questions" class="tab-panel hidden">
+      <div class="card" style="margin-bottom:14px;">
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between; margin-bottom:12px;">
+          <h3 style="margin:0;">📚 Teljes Kérdésbank</h3>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button id="btn-toggle-add-q" class="btn btn-sm btn-primary" type="button">+ Saját kérdés hozzáadása</button>
+            <button id="btn-reset-deck" class="btn btn-sm btn-ghost" type="button">🃏 Felhasznált pakli nullázása</button>
+          </div>
+        </div>
+
+        <form id="add-q-form" class="hidden" style="background:#f8fbf9; border:1px solid var(--border); border-radius:12px; padding:14px; margin-bottom:14px;">
+          <h4 style="margin-top:0;">➕ Új kérdés hozzáadása</h4>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px;">
+            <input id="nq-cat" placeholder="Kategória (pl. Culture & Traditions)" value="Teacher Custom" />
+            <select id="nq-lvl">
+              <option value="A2">A2 (könnyebb)</option>
+              <option value="B1" selected>B1 (középszint)</option>
+            </select>
+          </div>
+          <textarea id="nq-q" rows="2" placeholder="Angol kérdés (13 éveseknek, max B1 szókincs)..." style="margin-bottom:10px;" required></textarea>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+            <input id="nq-o0" placeholder="A opció" required />
+            <input id="nq-o1" placeholder="B opció" required />
+            <input id="nq-o2" placeholder="C opció" required />
+            <input id="nq-o3" placeholder="D opció" required />
+          </div>
+          <div style="display:grid; grid-template-columns:180px 1fr; gap:10px; margin-bottom:10px;">
+            <select id="nq-correct">
+              <option value="0">Helyes: A</option>
+              <option value="1">Helyes: B</option>
+              <option value="2">Helyes: C</option>
+              <option value="3">Helyes: D</option>
+            </select>
+            <input id="nq-exp" placeholder="Rövid angol magyarázat..." />
+          </div>
+          <button class="btn btn-primary btn-sm" type="submit">Mentés a kérdésbankba</button>
+        </form>
+
+        <div style="display:grid; grid-template-columns: minmax(180px, 2fr) 1fr 1fr 1fr; gap:10px;">
+          <input id="q-search" type="text" placeholder="Keresés a kérdésekben..." />
+          <select id="q-filter-cat"><option value="">Minden kategória</option></select>
+          <select id="q-filter-lvl">
+            <option value="">Minden szint</option>
+            <option value="A2">A2</option>
+            <option value="B1">B1</option>
+          </select>
+          <select id="q-filter-status">
+            <option value="">Minden állapot</option>
+            <option value="unused">Még nem használt</option>
+            <option value="used">Már felhasznált</option>
+            <option value="disabled">Letiltott</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="questions-list"></div>
+    </section>
+
+    <!-- TAB: TEAMS & GAME -->
+    <section id="tab-teams" class="tab-panel hidden">
+      <div class="game-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="card">
+          <h3 style="margin-top:0;">🏆 Csapatok állása</h3>
+          <div id="t-teams-list"></div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0;">🎁 Aktív kártya & Események</h3>
+          <div id="t-pending-box" style="margin-bottom:12px;"></div>
+          <div id="t-events" class="event-feed" style="max-height:420px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: SETTINGS -->
+    <section id="tab-settings" class="tab-panel hidden">
+      <div class="card" style="max-width:650px;">
+        <h3 style="margin-top:0;">⚙️ Játék- és Fókusz-zár beállítások</h3>
+        <form id="settings-form">
+          <label style="display:flex; align-items:center; gap:10px; font-weight:700; margin-bottom:14px; cursor:pointer;">
+            <input id="set-strict" type="checkbox" style="width:auto;" />
+            Fókusz-zár (Másik fülre / alkalmazásra váltás észlelése és azonnali képernyőzár)
+          </label>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:14px;">
+            <div>
+              <label style="font-weight:700; display:block; margin-bottom:4px;">Zárolás ennyi figyelmeztetés után (0 = nincs auto-zár)</label>
+              <input id="set-strikes" type="number" min="0" max="20" />
+            </div>
+            <div>
+              <label style="font-weight:700; display:block; margin-bottom:4px;">Kérdés időzítő (mp, 0 = nincs)</label>
+              <input id="set-timer" type="number" min="0" max="300" />
+            </div>
+            <div>
+              <label style="font-weight:700; display:block; margin-bottom:4px;">Bónusz lépés helyes válasznál</label>
+              <input id="set-bonus" type="number" min="0" max="6" />
+            </div>
+            <div>
+              <label style="font-weight:700; display:block; margin-bottom:4px;">Visszalépés hibás válasznál</label>
+              <input id="set-penalty" type="number" min="0" max="6" />
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit">💾 Beállítások mentése</button>
+        </form>
+        <hr style="margin:20px 0; border:none; border-top:1px solid var(--border);" />
+        <button id="btn-full-reset" class="btn btn-danger" type="button">🗑️ Teljes osztály alaphelyzetbe állítása (minden diák törlése)</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/teacher.js"></script>
+</body>
+</html>

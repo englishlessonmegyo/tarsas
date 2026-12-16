@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: karacsonyi-kigyos-letras
+    runtime: python
+    plan: free
+    buildCommand: python3 --version
+    startCommand: python3 server.py
+    healthCheckPath: /health
+    envVars:
+      - key: TEACHER_PIN
+        value: "2026"

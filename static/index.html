@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christmas Snakes &amp; Ladders</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="game-theme">
+  <header class="snow-bar">
+    <h1>🎄 Christmas Snakes &amp; Ladders <span id="round-pill" class="pill ok">Round 1</span></h1>
+    <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+      <span id="conn-pill" class="pill">Connecting...</span>
+      <span id="focus-pill" class="pill neutral hidden">Focus</span>
+    </div>
+  </header>
+
+  <!-- JOIN SCREEN -->
+  <main id="join-screen" class="container">
+    <div class="candy-frame join-wrap">
+      <div class="candy-frame-inner">
+        <h2 style="margin-top:0; font-size:1.7rem; text-align:center;">🎅 Join the Game!</h2>
+        <p style="color:#fde68a; text-align:center; margin-top:4px;">
+          Enter your name to join a <strong>3-player team</strong> automatically.
+        </p>
+        <form id="join-form" class="cream-inner">
+          <div style="margin-bottom:12px;">
+            <label style="font-weight:800; display:block; margin-bottom:5px;">Your Name (e.g. Alex Smith)</label>
+            <input id="input-name" type="text" maxlength="28" placeholder="Type your full name..." required />
+          </div>
+          <div style="margin-bottom:14px;">
+            <label style="font-weight:800; display:block; margin-bottom:5px;">Room Code</label>
+            <input id="input-room" type="text" maxlength="10" value="XMAS" required />
+          </div>
+          <div id="join-error" style="color:var(--red); font-weight:800; margin-bottom:10px;"></div>
+          <button class="btn btn-primary" style="width:100%; font-size:1.15rem; padding:13px;" type="submit">
+            🎄 Play!
+          </button>
+        </form>
+        <div style="margin-top:14px; padding:11px 13px; background:rgba(0,0,0,0.28); border:2px solid rgba(255,255,255,0.2); border-radius:14px; font-size:0.86rem; color:#fef3c7;">
+          <strong>⚠️ Classroom Rule:</strong> Stay inside the game tab! Switching to another tab or app alerts your teacher immediately.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- MOBILE-FOCUSED GAME SCREEN (Dice + My Team + Question Cards; Board is on the Projector!) -->
+  <main id="game-screen" class="container hidden" style="max-width:560px;">
+    <div class="candy-card" style="margin-bottom:14px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <div>
+        <div id="phase-title" style="font-weight:800; font-size:1.12rem;">⏳ Waiting for your teacher...</div>
+        <div id="phase-subtitle" style="color:#fde68a; font-size:0.88rem; margin-top:2px;">📺 Watch the game board on the projector!</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <div id="my-team-badge" class="pill ok" style="font-size:0.9rem;"></div>
+        <div class="score-badge-stack">
+          <span class="score-badge-top">Score</span>
+          <span id="my-score-val" class="score-badge-val">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- DICE & ROLL -->
+    <div class="candy-frame" style="margin-bottom:16px;">
+      <div class="candy-frame-inner">
+        <div id="your-turn-callout" class="your-turn-callout hidden">
+          🎲 IT'S YOUR TURN — ROLL!
+        </div>
+        <div class="dice-box">
+          <div id="dice-face" class="dice-face">🎲</div>
+          <div style="flex:1;">
+            <div id="turn-label" style="font-weight:900; font-size:1.05rem;">Waiting...</div>
+            <div id="roller-hint" style="font-size:0.85rem; color:#7c2d12; margin-top:2px; font-weight:700;"></div>
+          </div>
+        </div>
+        <button id="btn-roll" class="btn btn-candy-red" style="width:100%; font-size:1.22rem; padding:15px;" type="button" disabled>
+          🎲 ROLL THE DICE!
+        </button>
+        <div id="roll-feedback" style="margin-top:10px; font-size:0.94rem; font-weight:700; color:#fef08a; min-height:22px; text-align:center;"></div>
+      </div>
+    </div>
+
+    <!-- MY TEAM -->
+    <div class="candy-card">
+      <h3 style="margin:0 0 10px 0;">👥 My Team (3 Players)</h3>
+      <div id="my-team-box" class="cream-inner"></div>
+    </div>
+  </main>
+
+  <!-- QUESTION MODAL (Auto-closes 3s after answer!) -->
+  <div id="question-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+        <span id="q-badge" class="pill warn">🎁 Christmas Card</span>
+        <span id="q-timer" class="pill warn">⏱️ 45s</span>
+      </div>
+      <div id="q-team-info" style="font-size:0.9rem; color:#7c2d12; font-weight:800; margin-bottom:8px;"></div>
+      <h2 id="q-text" style="margin:0 0 16px 0; font-size:1.2rem; line-height:1.4;"></h2>
+      <div id="q-options"></div>
+      <div id="q-result-box" class="hidden" style="margin-top:14px; padding:14px; border-radius:14px;"></div>
+      <div id="q-auto-close" class="hidden" style="margin-top:10px; text-align:center; font-weight:800; color:#7c2d12; font-size:0.92rem;"></div>
+    </div>
+  </div>
+
+  <!-- VIOLATION / TEACHER LOCK OVERLAY -->
+  <div id="lock-overlay" class="lock-overlay hidden">
+    <div class="lock-box">
+      <div style="font-size:3.6rem;">⛔</div>
+      <h2 id="lock-title" style="margin:10px 0; font-size:1.6rem;">GAME LOCKED!</h2>
+      <p id="lock-reason" style="font-size:1.05rem; line-height:1.5;"></p>
+      <p id="lock-strikes" style="font-weight:800; color:#fde047;"></p>
+      <button id="btn-resume-fs" class="btn btn-gold hidden" style="margin-top:14px; font-size:1.05rem; padding:13px 24px;" type="button">
+        🎮 Return to Game
+      </button>
+      <div id="lock-teacher-wait" class="hidden" style="margin-top:14px; padding:12px; background:rgba(0,0,0,0.35); border-radius:12px; font-weight:700;">
+        🔒 Locked by Focus Guard / Teacher. Please ask your teacher to unlock you!
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/sfx.js"></script>
+  <script src="/static/board_renderer.js"></script>
+  <script src="/static/student.js"></script>
+</body>
+</html>

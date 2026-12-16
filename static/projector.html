@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Board — Christmas Snakes &amp; Ladders</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="game-theme">
+  <header class="snow-bar">
+    <h1>📽️ Christmas Snakes &amp; Ladders <span id="proj-round" class="pill ok">Round 1</span></h1>
+    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+      <button id="btn-sfx" class="btn btn-sm btn-gold" type="button">🔊 Click to Enable Sounds!</button>
+      <span id="proj-join-url" class="pill" style="font-size:0.95rem;">Join: ...</span>
+      <span id="proj-room-code" class="pill ok" style="font-size:0.95rem;">Code: XMAS</span>
+      <span id="proj-q-count" class="pill warn">Cards: 0 / 160</span>
+    </div>
+  </header>
+
+  <main class="projector-grid">
+    <!-- BIG BOARD -->
+    <div class="board-card">
+      <svg id="projector-board" class="board-svg"></svg>
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <aside style="display:flex; flex-direction:column; gap:12px;">
+      <!-- LIVE TURN / DICE -->
+      <div class="candy-frame">
+        <div class="candy-frame-inner">
+          <div id="proj-phase" style="font-weight:800; font-size:1.18rem; margin-bottom:8px;">⏳ Waiting for players...</div>
+          <div class="dice-box" style="margin-bottom:0;">
+            <div id="proj-dice" class="dice-face">🎲</div>
+            <div id="proj-roll-text" style="font-weight:800; font-size:0.98rem;">No rolls yet.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTIVE QUESTION / RESULT ON PROJECTOR -->
+      <div id="proj-card-box" class="candy-card hidden" style="background:#fff9f0; color:#2b1810; border:5px solid #f59e0b;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:6px;">
+          <span id="proj-card-badge" class="pill warn">🎁 Christmas Card</span>
+          <span id="proj-card-timer" class="pill warn"></span>
+        </div>
+        <div id="proj-card-team" style="font-size:0.86rem; font-weight:800; color:#7c2d12; margin-bottom:6px;"></div>
+        <div id="proj-card-q" style="font-size:1.06rem; font-weight:800; line-height:1.35; margin-bottom:10px;"></div>
+        <div id="proj-card-opts" style="display:flex; flex-direction:column; gap:6px; font-size:0.92rem;"></div>
+        <div id="proj-card-exp" class="hidden" style="margin-top:10px; padding:10px; border-radius:12px; font-size:0.88rem;"></div>
+      </div>
+
+      <!-- TEAMS -->
+      <div class="candy-card">
+        <h3 style="margin:0 0 8px 0;">🏆 Team Standings</h3>
+        <div id="proj-teams"></div>
+      </div>
+
+      <!-- EVENTS -->
+      <div class="candy-card">
+        <h3 style="margin:0 0 8px 0;">📜 Live Feed</h3>
+        <div id="proj-events" class="cream-inner event-feed" style="max-height:165px;"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/sfx.js"></script>
+  <script src="/static/board_renderer.js"></script>
+  <script src="/static/projector.js"></script>
+</body>
+</html>
