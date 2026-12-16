@@ -5,6 +5,7 @@
   let studentId = localStorage.getItem(STORAGE_KEY) || null;
   let lastState = null;
   let sse = null;
+  let sseReconnectTimer = null;
   let dismissedResultId = null;
   let scheduledAutoCloseForId = null;
   let lastSoundedCardId = null;
@@ -183,8 +184,22 @@
     applyState({ ...pub, me: mergedMe });
   }
 
+  function scheduleSSEReconnect() {
+    if (sseReconnectTimer) return;
+    sseReconnectTimer = setTimeout(() => {
+      sseReconnectTimer = null;
+      connectSSE();
+    }, 1800);
+  }
+
   function connectSSE() {
-    if (sse) sse.close();
+    if (sseReconnectTimer) {
+      clearTimeout(sseReconnectTimer);
+      sseReconnectTimer = null;
+    }
+    if (sse) {
+      try { sse.close(); } catch (_) {}
+    }
     sse = new EventSource("/api/events");
     sse.onopen = () => setConn("Live", "ok");
     sse.onmessage = (ev) => {
@@ -199,6 +214,9 @@
     };
     sse.onerror = () => {
       setConn("Reconnecting...", "warn");
+      if (sse && sse.readyState === EventSource.CLOSED) {
+        scheduleSSEReconnect();
+      }
     };
   }
 
@@ -610,6 +628,9 @@
   }, 5000);
 
   setInterval(() => {
+    if (!sse || sse.readyState === EventSource.CLOSED) {
+      scheduleSSEReconnect();
+    }
     if (!sse || sse.readyState !== EventSource.OPEN) {
       refreshState();
     }

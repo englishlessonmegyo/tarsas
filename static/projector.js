@@ -4,6 +4,9 @@
   const $ = (id) => document.getElementById(id);
   let lastState = null;
   let sse = null;
+  let sseReconnectTimer = null;
+  let refreshInFlight = false;
+  let refreshQueued = false;
   let lastVersion = 0;
   let timerInterval = null;
   let isAnimatingRoll = false;
@@ -78,16 +81,42 @@
   }
 
   async function refresh() {
+    if (refreshInFlight) {
+      refreshQueued = true;
+      return;
+    }
+    refreshInFlight = true;
     try {
       const res = await fetch("/api/state", { cache: "no-store" });
       if (!res.ok) return;
       const data = await res.json();
       applyState(data);
-    } catch (_) {}
+    } catch (_) {
+    } finally {
+      refreshInFlight = false;
+      if (refreshQueued) {
+        refreshQueued = false;
+        refresh();
+      }
+    }
+  }
+
+  function scheduleSSEReconnect() {
+    if (sseReconnectTimer) return;
+    sseReconnectTimer = setTimeout(() => {
+      sseReconnectTimer = null;
+      connectSSE();
+    }, 1800);
   }
 
   function connectSSE() {
-    if (sse) sse.close();
+    if (sseReconnectTimer) {
+      clearTimeout(sseReconnectTimer);
+      sseReconnectTimer = null;
+    }
+    if (sse) {
+      try { sse.close(); } catch (_) {}
+    }
     sse = new EventSource("/api/events");
     sse.onmessage = (ev) => {
       try {
@@ -98,6 +127,11 @@
           refresh();
         }
       } catch (_) {}
+    };
+    sse.onerror = () => {
+      if (sse && sse.readyState === EventSource.CLOSED) {
+        scheduleSSEReconnect();
+      }
     };
   }
 
@@ -288,6 +322,9 @@
   connectSSE();
   refresh();
   setInterval(() => {
+    if (!sse || sse.readyState === EventSource.CLOSED) {
+      scheduleSSEReconnect();
+    }
     if (!sse || sse.readyState !== EventSource.OPEN) {
       refresh();
     }

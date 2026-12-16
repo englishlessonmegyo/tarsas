@@ -115,7 +115,7 @@ class AppHandler(BaseHTTPRequestHandler):
                 except queue.Empty:
                     self.wfile.write(b": ping\n\n")
                     self.wfile.flush()
-        except (BrokenPipeError, ConnectionResetError, OSError):
+        except Exception:
             pass
         finally:
             with ENGINE.lock:
@@ -123,6 +123,18 @@ class AppHandler(BaseHTTPRequestHandler):
                     ENGINE.sse_listeners.remove(q)
 
     def do_GET(self) -> None:
+        try:
+            self._do_GET_inner()
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+        except Exception as exc:
+            sys.stderr.write(f"GET error: {exc}\n")
+            try:
+                self._send_json(HTTPStatus.INTERNAL_SERVER_ERROR, {"error": "Szerver hiba"})
+            except Exception:
+                pass
+
+    def _do_GET_inner(self) -> None:
         parsed = urlparse(self.path)
         path = parsed.path
 
@@ -165,6 +177,18 @@ class AppHandler(BaseHTTPRequestHandler):
         self.send_error(HTTPStatus.NOT_FOUND)
 
     def do_POST(self) -> None:
+        try:
+            self._do_POST_inner()
+        except (BrokenPipeError, ConnectionResetError):
+            pass
+        except Exception as exc:
+            sys.stderr.write(f"POST error: {exc}\n")
+            try:
+                self._send_json(HTTPStatus.INTERNAL_SERVER_ERROR, {"error": "Szerver hiba"})
+            except Exception:
+                pass
+
+    def _do_POST_inner(self) -> None:
         parsed = urlparse(self.path)
         path = parsed.path
         body = self._read_json_body()
@@ -243,6 +267,12 @@ class ReusableThreadingHTTPServer(ThreadingHTTPServer):
     allow_reuse_address = True
     daemon_threads = True
     request_queue_size = 128
+
+    def handle_error(self, request, client_address) -> None:
+        exc = sys.exc_info()[1]
+        if isinstance(exc, (BrokenPipeError, ConnectionResetError, TimeoutError, OSError)):
+            return
+        super().handle_error(request, client_address)
 
 
 def main() -> None:

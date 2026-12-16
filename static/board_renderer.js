@@ -520,61 +520,69 @@ window.BoardRenderer = (function () {
   }
 
   async function animateRoll(svgEl, board, getTeams, myTeamId, rollInfo, onStepText, onComplete, prePauseMs = null) {
-    if (!rollInfo) {
+    if (!rollInfo || !board) {
       if (onComplete) onComplete();
       return;
     }
-    const tid = rollInfo.teamId;
-    const overrides = { [tid]: rollInfo.fromPos };
-    if (svgEl) render(svgEl, board, getTeams(), myTeamId, overrides, null);
-    const waitMs = prePauseMs !== null ? prePauseMs : (rollInfo.roll ? 950 : 350);
-    if (rollInfo.roll && onStepText) {
-      onStepText(`🎲 ${rollInfo.teamIcon} ${rollInfo.teamName} rolled a ${rollInfo.roll}!`);
-    }
-    await sleep(waitMs);
+    try {
+      const maxTile = Number(board.totalTiles || 48);
+      const clamp = (v) => Math.max(0, Math.min(maxTile, Number(v) || 0));
+      const fromPos = clamp(rollInfo.fromPos);
+      const rawPos = clamp(rollInfo.rawPos);
+      const finalPos = clamp(rollInfo.finalPos);
 
-    const dir = rollInfo.rawPos >= rollInfo.fromPos ? 1 : -1;
-    let stepIdx = 0;
-    for (
-      let step = rollInfo.fromPos + dir;
-      dir > 0 ? step <= rollInfo.rawPos : step >= rollInfo.rawPos;
-      step += dir
-    ) {
-      overrides[tid] = step;
+      const tid = rollInfo.teamId;
+      const overrides = { [tid]: fromPos };
       if (svgEl) render(svgEl, board, getTeams(), myTeamId, overrides, null);
-      if (window.SFX) {
-        if (dir > 0) window.SFX.playStep(stepIdx++);
-        else window.SFX.playStep(Math.max(0, 5 - stepIdx++));
+      const waitMs = prePauseMs !== null ? prePauseMs : (rollInfo.roll ? 950 : 350);
+      if (rollInfo.roll && onStepText) {
+        onStepText(`🎲 ${rollInfo.teamIcon} ${rollInfo.teamName} rolled a ${rollInfo.roll}!`);
       }
-      if (onStepText) {
-        onStepText(
-          dir > 0
-            ? `${rollInfo.teamIcon} ${rollInfo.teamName} stepping → tile ${step}...`
-            : `${rollInfo.teamIcon} ${rollInfo.teamName} stepping back → tile ${step}...`
-        );
+      await sleep(waitMs);
+
+      const dir = rawPos >= fromPos ? 1 : -1;
+      let stepIdx = 0;
+      for (
+        let step = fromPos + dir;
+        dir > 0 ? step <= rawPos : step >= rawPos;
+        step += dir
+      ) {
+        overrides[tid] = step;
+        if (svgEl) render(svgEl, board, getTeams(), myTeamId, overrides, null);
+        if (window.SFX) {
+          if (dir > 0) window.SFX.playStep(stepIdx++);
+          else window.SFX.playStep(Math.max(0, 5 - stepIdx++));
+        }
+        if (onStepText) {
+          onStepText(
+            dir > 0
+              ? `${rollInfo.teamIcon} ${rollInfo.teamName} stepping → tile ${step}...`
+              : `${rollInfo.teamIcon} ${rollInfo.teamName} stepping back → tile ${step}...`
+          );
+        }
+        await sleep(600);
       }
-      await sleep(600);
-    }
 
-    if (rollInfo.moveType === "ladder") {
-      if (onStepText) onStepText(`🪜 LADDER! Climbing up to tile ${rollInfo.finalPos}!`);
-      await sleep(550);
-      overrides[tid] = rollInfo.finalPos;
-      if (svgEl) render(svgEl, board, getTeams(), myTeamId, overrides, tid);
-      if (window.SFX) window.SFX.playLadder();
-      await sleep(1250);
-    } else if (rollInfo.moveType === "snake") {
-      if (onStepText) onStepText(`🐍 SNAKE! Sliding down to tile ${rollInfo.finalPos}!`);
-      await sleep(550);
-      overrides[tid] = rollInfo.finalPos;
-      if (svgEl) render(svgEl, board, getTeams(), myTeamId, overrides, tid);
-      if (window.SFX) window.SFX.playSnake();
-      await sleep(1250);
-    } else {
-      await sleep(350);
+      if (rollInfo.moveType === "ladder") {
+        if (onStepText) onStepText(`🪜 LADDER! Climbing up to tile ${finalPos}!`);
+        await sleep(550);
+        overrides[tid] = finalPos;
+        if (svgEl) render(svgEl, board, getTeams(), myTeamId, overrides, tid);
+        if (window.SFX) window.SFX.playLadder();
+        await sleep(1250);
+      } else if (rollInfo.moveType === "snake") {
+        if (onStepText) onStepText(`🐍 SNAKE! Sliding down to tile ${finalPos}!`);
+        await sleep(550);
+        overrides[tid] = finalPos;
+        if (svgEl) render(svgEl, board, getTeams(), myTeamId, overrides, tid);
+        if (window.SFX) window.SFX.playSnake();
+        await sleep(1250);
+      } else {
+        await sleep(350);
+      }
+    } finally {
+      if (onComplete) onComplete();
     }
-
-    if (onComplete) onComplete();
   }
 
   return { render, animateRoll };

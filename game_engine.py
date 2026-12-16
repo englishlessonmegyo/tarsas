@@ -130,7 +130,11 @@ class GameEngine:
             try:
                 q.put_nowait(ver)
             except Exception:
-                pass
+                try:
+                    q.get_nowait()
+                    q.put_nowait(ver)
+                except Exception:
+                    pass
         self._save_state()
 
     def _add_public_event(self, text: str, kind: str = "info") -> None:
@@ -729,8 +733,14 @@ class GameEngine:
                     if sid in t["memberIds"]:
                         t["memberIds"].remove(sid)
                 self.state["teams"] = [t for t in self.state["teams"] if t["memberIds"]]
+                team_ids = {t["id"] for t in self.state["teams"]}
+                pq = self.state.get("pendingQuestion")
+                if pq and pq.get("teamId") not in team_ids:
+                    self.state["pendingQuestion"] = None
                 if self.state["teams"]:
                     self.state["currentTeamIndex"] %= len(self.state["teams"])
+                else:
+                    self.state["currentTeamIndex"] = 0
             elif action == "skip_turn":
                 self.state["pendingQuestion"] = None
                 self._advance_turn()
@@ -739,16 +749,21 @@ class GameEngine:
                 self.state["alerts"] = []
             elif action == "update_settings":
                 s = self.state["settings"]
-                for k in (
-                    "strictFocusLock",
-                    "autoLockStrikes",
-                    "questionTimerSeconds",
-                    "bonusStepsOnCorrect",
-                    "penaltyStepsOnWrong",
-                    "teamSize",
-                ):
+                if "strictFocusLock" in payload:
+                    s["strictFocusLock"] = bool(payload["strictFocusLock"])
+                int_bounds = {
+                    "autoLockStrikes": (0, 50),
+                    "questionTimerSeconds": (0, 300),
+                    "bonusStepsOnCorrect": (0, 6),
+                    "penaltyStepsOnWrong": (0, 6),
+                    "teamSize": (1, 10),
+                }
+                for k, (lo, hi) in int_bounds.items():
                     if k in payload:
-                        s[k] = payload[k]
+                        try:
+                            s[k] = max(lo, min(hi, int(payload[k])))
+                        except (TypeError, ValueError):
+                            pass
             elif action == "toggle_question":
                 qid = payload.get("questionId")
                 if qid not in self.question_map:

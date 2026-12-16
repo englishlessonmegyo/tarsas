@@ -4,6 +4,10 @@
   const TOKEN_KEY = "xmas_snakes_teacher_token";
   let token = sessionStorage.getItem(TOKEN_KEY) || "";
   let state = null;
+  let sse = null;
+  let sseReconnectTimer = null;
+  let refreshInFlight = false;
+  let refreshQueued = false;
   let lastVersion = 0;
   let lastAlertCount = 0;
   let activeTab = "students";
@@ -77,6 +81,11 @@
 
   async function refresh() {
     if (!token) return;
+    if (refreshInFlight) {
+      refreshQueued = true;
+      return;
+    }
+    refreshInFlight = true;
     try {
       const data = await api("/api/teacher/state");
       if (state && (data.alerts || []).length > lastAlertCount) {
@@ -90,16 +99,43 @@
       lastVersion = data.version;
       showDashboard();
       render();
-    } catch (_) {}
+    } catch (_) {
+    } finally {
+      refreshInFlight = false;
+      if (refreshQueued) {
+        refreshQueued = false;
+        refresh();
+      }
+    }
+  }
+
+  function scheduleSSEReconnect() {
+    if (sseReconnectTimer) return;
+    sseReconnectTimer = setTimeout(() => {
+      sseReconnectTimer = null;
+      connectSSE();
+    }, 1800);
   }
 
   function connectSSE() {
-    const sse = new EventSource("/api/events");
+    if (sseReconnectTimer) {
+      clearTimeout(sseReconnectTimer);
+      sseReconnectTimer = null;
+    }
+    if (sse) {
+      try { sse.close(); } catch (_) {}
+    }
+    sse = new EventSource("/api/events");
     sse.onmessage = (ev) => {
       try {
         const msg = JSON.parse(ev.data);
         if (msg.version && msg.version !== lastVersion) refresh();
       } catch (_) {}
+    };
+    sse.onerror = () => {
+      if (sse && sse.readyState === EventSource.CLOSED) {
+        scheduleSSEReconnect();
+      }
     };
   }
 
@@ -407,5 +443,13 @@
   } else {
     showLogin();
   }
+  setInterval(() => {
+    if (!sse || sse.readyState === EventSource.CLOSED) {
+      scheduleSSEReconnect();
+    }
+    if (!sse || sse.readyState !== EventSource.OPEN) {
+      refresh();
+    }
+  }, 1500);
   setInterval(refresh, 5000);
 })();
